@@ -1,0 +1,2041 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="نئون فیت">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#0A0D0B">
+    <meta name="msapplication-TileColor" content="#0A0D0B">
+
+    <!-- Custom Neon Green Dumbbell / Lightning SVG App Icon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%230A0D0B'/%3E%3Crect x='8' y='8' width='164' height='164' rx='34' fill='none' stroke='%2339FF14' stroke-opacity='0.35' stroke-width='3'/%3E%3Cg transform='translate(90 90)'%3E%3Cpath d='M-52 -16 L-52 16 M-40 -26 L-40 26 M40 -26 L40 26 M52 -16 L52 16 M-40 0 L40 0' stroke='%2339FF14' stroke-width='9' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M4 -32 L-14 2 L0 2 L-4 32 L14 -2 L0 -2 Z' fill='%2339FF14' stroke='%230A0D0B' stroke-width='2' stroke-linejoin='round'/%3E%3C/g%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%230A0D0B'/%3E%3Crect x='8' y='8' width='164' height='164' rx='34' fill='none' stroke='%2339FF14' stroke-opacity='0.35' stroke-width='3'/%3E%3Cg transform='translate(90 90)'%3E%3Cpath d='M-52 -16 L-52 16 M-40 -26 L-40 26 M40 -26 L40 26 M52 -16 L52 16 M-40 0 L40 0' stroke='%2339FF14' stroke-width='9' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M4 -32 L-14 2 L0 2 L-4 32 L14 -2 L0 -2 Z' fill='%2339FF14' stroke='%230A0D0B' stroke-width='2' stroke-linejoin='round'/%3E%3C/g%3E%3C/svg%3E">
+
+    <!-- Embedded Web App Manifest -->
+    <link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22%D9%86%D8%A6%D9%88%D9%86%20%D9%81%DB%8C%D8%AA%22%2C%22short_name%22%3A%22%D9%86%D8%A6%D9%88%D9%86%20%D9%81%DB%8C%D8%AA%22%2C%22description%22%3A%22%D8%B3%D8%A7%D8%B2%D9%86%D8%AF%D9%87%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%20%D9%88%20%D8%AB%D8%A8%D8%AA%20%D8%B1%DA%A9%D9%88%D8%B1%D8%AF%20%D8%A8%D8%AF%D9%86%D8%B3%D8%A7%D8%B2%DB%8C%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22dir%22%3A%22rtl%22%2C%22lang%22%3A%22fa%22%2C%22theme_color%22%3A%22%230A0D0B%22%2C%22background_color%22%3A%22%230A0D0B%22%2C%22start_url%22%3A%22.%22%7D">
+
+    <title>نئون فیت | سازنده برنامه و ثبت رکورد بدنسازی</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Vazirmatn', 'system-ui', 'sans-serif'] },
+                    colors: {
+                        neon: { DEFAULT: '#39FF14', soft: '#00FF66', dark: '#147A08', glow: 'rgba(57, 255, 20, 0.25)' },
+                        obsidian: { bg: '#0A0D0B', card: '#101612', elevated: '#16201A', border: '#1F2E23' }
+                    },
+                    boxShadow: {
+                        'neon-sm': '0 0 12px rgba(57, 255, 20, 0.25)',
+                        'neon-md': '0 0 22px rgba(57, 255, 20, 0.35)',
+                        'neon-lg': '0 0 34px rgba(57, 255, 20, 0.45)',
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        body {
+            background-color: #0A0D0B;
+            color: #F4F7F5;
+            font-family: 'Vazirmatn', system-ui, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+            overscroll-behavior-y: none;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .progress-glow { box-shadow: 0 0 12px rgba(57, 255, 20, 0.55); transition: width 0.35s cubic-bezier(0.4, 0, 0.2, 1); }
+        .set-check { transition: all 0.18s ease; }
+        .set-check.done { background-color: #39FF14; border-color: #39FF14; color: #070A08; box-shadow: 0 0 12px rgba(57, 255, 20, 0.45); }
+        .pt-safe { padding-top: calc(0.9rem + env(safe-area-inset-top, 0px)); }
+        .pb-safe { padding-bottom: calc(6.5rem + env(safe-area-inset-bottom, 16px)); }
+        .nav-safe { padding-bottom: env(safe-area-inset-bottom, 10px); }
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade-up { animation: fadeUp 0.22s ease-out forwards; }
+        #toast { transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1); }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-start">
+
+    <!-- Mobile App Shell -->
+    <div class="w-full max-w-md min-h-screen bg-obsidian-bg relative flex flex-col shadow-2xl border-x border-obsidian-border/30">
+
+        <!-- Sticky Top Header -->
+        <header class="sticky top-0 z-30 bg-obsidian-bg/92 backdrop-blur-lg border-b border-obsidian-border px-4 pt-safe pb-3">
+            <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5 min-w-0">
+                    <div class="w-9 h-9 rounded-xl bg-neon/10 border border-neon/40 flex items-center justify-center shadow-neon-sm shrink-0">
+                        <svg class="w-5 h-5 text-neon" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <div class="min-w-0">
+                        <h1 class="text-base font-extrabold tracking-tight text-white flex items-center gap-1">
+                            نئون<span class="text-neon">فیت</span>
+                            <span class="text-[9px] px-1.5 py-0.5 rounded bg-neon/15 text-neon border border-neon/30 font-bold">PRO</span>
+                        </h1>
+                        <p id="header-subtitle" class="text-[10px] text-gray-400 truncate">سازنده برنامه، تغذیه، بدن و آنالیز</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                    <button onclick="openCalculatorModal()" title="ماشین‌حساب صفحه و دمبل" class="p-2 rounded-xl bg-obsidian-elevated border border-obsidian-border hover:border-neon/50 text-gray-200 hover:text-neon active:scale-95 transition">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                        </svg>
+                    </button>
+                    <button onclick="openBackupModal()" title="پشتیبان‌گیری و بازیابی" class="p-2 rounded-xl bg-obsidian-elevated border border-obsidian-border hover:border-neon/50 text-gray-200 hover:text-neon active:scale-95 transition">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 7H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-3m-1 4l-3 3m0 0l-3-3m3 3V4"/>
+                        </svg>
+                    </button>
+                    <button onclick="openTimerModal()" class="flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-obsidian-elevated border border-obsidian-border hover:border-neon/50 text-xs font-bold text-neon active:scale-95 transition">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="9"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3 2"/>
+                        </svg>
+                        <span id="header-timer-badge" class="tabular-nums">۰۱:۰۰</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Toast Notification with Optional Undo -->
+        <div id="toast" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 -translate-y-3 max-w-[92%] px-3.5 py-2.5 rounded-2xl bg-obsidian-elevated border border-neon/60 shadow-neon-sm text-xs font-bold text-white flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-neon shrink-0"></span>
+            <span id="toast-text" class="truncate">ذخیره شد</span>
+            <button id="toast-undo-btn" onclick="triggerUndo()" class="pointer-events-auto hidden px-2 py-0.5 rounded-lg bg-neon text-obsidian-bg font-extrabold text-[11px] shrink-0 active:scale-95">بازگردانی</button>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="flex-1 px-4 pt-4 pb-safe space-y-4">
+
+            <!-- TAB 1: PROGRAMS -->
+            <section id="view-programs" class="space-y-4 animate-fade-up">
+                <div class="rounded-2xl bg-obsidian-card border border-obsidian-border p-3.5">
+                    <div class="flex items-center justify-between mb-2.5">
+                        <span class="text-xs font-bold text-gray-300">برنامه هفتگی</span>
+                        <button onclick="selectedDayFilter = null; renderProgramsView();" id="clear-day-filter-btn" class="hidden text-[11px] font-semibold text-neon hover:underline">نمایش همه</button>
+                    </div>
+                    <div id="weekly-strip" class="grid grid-cols-7 gap-1.5"></div>
+                </div>
+
+                <div class="flex items-center justify-between px-0.5">
+                    <div>
+                        <h2 id="programs-list-title" class="text-sm font-extrabold text-white">برنامه‌های من</h2>
+                        <p id="programs-count-label" class="text-[11px] text-gray-400">۰ برنامه</p>
+                    </div>
+                    <button onclick="openProgramModal()" class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-neon text-obsidian-bg text-xs font-extrabold shadow-neon-sm active:scale-95 transition">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+                        </svg>
+                        برنامه جدید
+                    </button>
+                </div>
+
+                <div id="programs-container" class="space-y-3"></div>
+            </section>
+
+            <!-- TAB 2: ACTIVE WORKOUT -->
+            <section id="view-workout" class="hidden space-y-4 animate-fade-up">
+                <div id="workout-container"></div>
+            </section>
+
+            <!-- TAB 3: NUTRITION -->
+            <section id="view-nutrition" class="hidden space-y-4 animate-fade-up">
+                <div class="rounded-2xl bg-obsidian-card border border-obsidian-border p-3 flex items-center justify-between">
+                    <button onclick="shiftNutritionDate(-1)" class="px-3 py-1.5 rounded-xl bg-obsidian-bg border border-obsidian-border hover:border-neon/50 text-xs font-bold text-gray-200 active:scale-95">روز قبل</button>
+                    <div class="text-center">
+                        <p id="nut-date-label" class="text-xs font-extrabold text-neon">امروز</p>
+                        <p id="nut-date-sub" class="text-[10px] text-gray-400 tabular-nums"></p>
+                    </div>
+                    <button onclick="shiftNutritionDate(1)" class="px-3 py-1.5 rounded-xl bg-obsidian-bg border border-obsidian-border hover:border-neon/50 text-xs font-bold text-gray-200 active:scale-95">روز بعد</button>
+                </div>
+
+                <div id="nut-summary-card" class="rounded-2xl bg-obsidian-card border border-obsidian-border p-4 space-y-3.5"></div>
+
+                <div class="rounded-2xl bg-obsidian-card border border-neon/35 p-4 space-y-3 shadow-neon-sm">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h3 class="text-sm font-extrabold text-white">ثبت سریع و هوشمند غذا</h3>
+                            <p class="text-[10px] text-gray-400">مثال: ۲۰۰ گرم سینه مرغ، ۳ عدد تخم‌مرغ، ۱ پیمانه وی</p>
+                        </div>
+                        <button onclick="openCustomFoodModal()" class="text-[10px] px-2.5 py-1.5 rounded-xl bg-obsidian-elevated border border-neon/40 text-neon font-bold active:scale-95">+ غذای دلخواه</button>
+                    </div>
+
+                    <div class="grid grid-cols-4 gap-1.5">
+                        <button onclick="setActiveMeal('breakfast')" id="meal-btn-breakfast" class="py-1.5 rounded-xl text-[11px] font-bold bg-neon/15 text-neon border border-neon/40">صبحانه</button>
+                        <button onclick="setActiveMeal('lunch')" id="meal-btn-lunch" class="py-1.5 rounded-xl text-[11px] font-bold bg-obsidian-bg text-gray-400 border border-obsidian-border">ناهار</button>
+                        <button onclick="setActiveMeal('dinner')" id="meal-btn-dinner" class="py-1.5 rounded-xl text-[11px] font-bold bg-obsidian-bg text-gray-400 border border-obsidian-border">شام</button>
+                        <button onclick="setActiveMeal('snack')" id="meal-btn-snack" class="py-1.5 rounded-xl text-[11px] font-bold bg-obsidian-bg text-gray-400 border border-obsidian-border">میان‌وعده</button>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <input id="smart-food-input" type="text" oninput="previewSmartFood()" onkeydown="if(event.key==='Enter') logSmartFood()" placeholder="مثلاً: 200 گرم سینه مرغ یا 1 عدد موز" class="flex-1 px-3.5 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs text-white focus:border-neon focus:outline-none">
+                        <button onclick="logSmartFood()" class="px-4 py-2.5 rounded-xl bg-neon text-obsidian-bg text-xs font-extrabold shadow-neon-sm active:scale-95 shrink-0">ثبت</button>
+                    </div>
+
+                    <div id="smart-food-preview" class="hidden rounded-xl bg-obsidian-bg border border-neon/30 p-2.5 text-[11px] text-gray-200"></div>
+
+                    <div class="flex flex-wrap gap-1.5">
+                        <button type="button" onclick="quickFillFood('200 گرم سینه مرغ')" class="text-[10px] px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-gray-300 hover:border-neon/50">۲۰۰g سینه مرغ</button>
+                        <button type="button" onclick="quickFillFood('3 عدد تخم مرغ')" class="text-[10px] px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-gray-300 hover:border-neon/50">۳ تخم‌مرغ</button>
+                        <button type="button" onclick="quickFillFood('150 گرم برنج')" class="text-[10px] px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-gray-300 hover:border-neon/50">۱۵۰g برنج</button>
+                        <button type="button" onclick="quickFillFood('1 پیمانه وی')" class="text-[10px] px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-gray-300 hover:border-neon/50">۱ پیمانه وی</button>
+                        <button type="button" onclick="quickFillFood('1 عدد موز')" class="text-[10px] px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-gray-300 hover:border-neon/50">۱ موز</button>
+                        <button type="button" onclick="quickFillFood('100 گرم ماست یونانی')" class="text-[10px] px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-gray-300 hover:border-neon/50">۱۰۰g ماست یونانی</button>
+                    </div>
+                </div>
+
+                <div id="water-card" class="rounded-2xl bg-obsidian-card border border-obsidian-border p-4 space-y-2.5"></div>
+                <div id="meals-list-container" class="space-y-3"></div>
+            </section>
+
+            <!-- TAB 4: BODY MEASUREMENTS -->
+            <section id="view-body" class="hidden space-y-4 animate-fade-up">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h2 class="text-base font-extrabold text-white">بدن من و اندازه‌گیری‌ها</h2>
+                        <p class="text-[11px] text-gray-400">BMI، BMR، TDEE، هدف ماکرو و روند سایزها</p>
+                    </div>
+                    <button onclick="openBodyMeasureModal()" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-neon text-obsidian-bg text-xs font-extrabold shadow-neon-sm active:scale-95 transition">+ ثبت سایز جدید</button>
+                </div>
+
+                <div class="rounded-2xl bg-obsidian-card border border-obsidian-border p-4 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-xs font-extrabold text-white">پروفایل بدنی و هدف کالری</h3>
+                        <button onclick="saveBodyProfile()" class="text-[10px] px-3 py-1 rounded-lg bg-neon/15 border border-neon/40 text-neon font-bold active:scale-95">ذخیره پروفایل</button>
+                    </div>
+                    <div class="grid grid-cols-2 gap-2.5">
+                        <div>
+                            <label class="block text-[10px] text-gray-400 mb-1">سن (سال)</label>
+                            <input id="bp-age" type="number" min="12" max="99" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs text-white text-center focus:border-neon focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] text-gray-400 mb-1">قد (cm)</label>
+                            <input id="bp-height" type="number" min="120" max="230" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs text-white text-center focus:border-neon focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] text-gray-400 mb-1">جنسیت</label>
+                            <select id="bp-gender" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs text-white focus:border-neon focus:outline-none">
+                                <option value="male">مرد</option>
+                                <option value="female">زن</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] text-gray-400 mb-1">سطح فعالیت</label>
+                            <select id="bp-activity" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs text-white focus:border-neon focus:outline-none">
+                                <option value="1.2">کم‌تحرک</option>
+                                <option value="1.375">سبک (۱-۳ روز)</option>
+                                <option value="1.55">متوسط (۳-۵ روز)</option>
+                                <option value="1.725">سنگین (۶ روز)</option>
+                                <option value="1.9">بسیار سنگین</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-[10px] text-gray-400 mb-1.5">هدف تغذیه</label>
+                        <div class="grid grid-cols-3 gap-2">
+                            <button type="button" onclick="setBodyGoal('cut')" id="goal-btn-cut" class="py-2 rounded-xl text-[11px] font-bold bg-obsidian-bg text-gray-400 border border-obsidian-border">کات (-۴۰۰)</button>
+                            <button type="button" onclick="setBodyGoal('maintain')" id="goal-btn-maintain" class="py-2 rounded-xl text-[11px] font-bold bg-neon/15 text-neon border border-neon/40">نگهداری</button>
+                            <button type="button" onclick="setBodyGoal('bulk')" id="goal-btn-bulk" class="py-2 rounded-xl text-[11px] font-bold bg-obsidian-bg text-gray-400 border border-obsidian-border">حجم (+۳۵۰)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="body-stats-cards" class="grid grid-cols-2 gap-2.5"></div>
+
+                <div class="rounded-2xl bg-obsidian-card border border-obsidian-border p-4 space-y-2.5">
+                    <div class="flex items-center justify-between gap-2">
+                        <h3 class="text-xs font-extrabold text-white">نمودار روند تغییرات</h3>
+                        <select id="body-chart-metric" onchange="renderBodyTrendChart()" class="px-2.5 py-1 rounded-lg bg-obsidian-bg border border-obsidian-border text-[11px] text-neon font-bold focus:outline-none">
+                            <option value="weight">وزن (kg)</option>
+                            <option value="bodyFat">درصد چربی (%)</option>
+                            <option value="chest">دور سینه (cm)</option>
+                            <option value="waist">دور کمر (cm)</option>
+                            <option value="bicepR">دور بازوی راست (cm)</option>
+                            <option value="bicepL">دور بازوی چپ (cm)</option>
+                            <option value="shoulder">دور شانه (cm)</option>
+                            <option value="thighR">دور ران راست (cm)</option>
+                        </select>
+                    </div>
+                    <div id="body-trend-chart" class="rounded-xl bg-obsidian-bg p-2.5 border border-obsidian-border/70"></div>
+                </div>
+
+                <div id="body-latest-grid" class="rounded-2xl bg-obsidian-card border border-obsidian-border p-4 space-y-3"></div>
+                <div id="body-history-list" class="space-y-2.5"></div>
+            </section>
+
+            <!-- TAB 5: RECORDS & ANALYTICS -->
+            <section id="view-records" class="hidden space-y-4 animate-fade-up">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h2 class="text-base font-extrabold text-white">رکوردها و آنالیز</h2>
+                        <p class="text-[11px] text-gray-400">1RM تخمینی، حجم کل، نظم هفتگی و تاریخچه</p>
+                    </div>
+                    <button onclick="openPRModal()" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-neon text-obsidian-bg text-xs font-extrabold shadow-neon-sm active:scale-95 transition">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+                        </svg>
+                        ثبت رکورد
+                    </button>
+                </div>
+
+                <div id="analytics-card" class="rounded-2xl bg-obsidian-card border border-obsidian-border p-4 space-y-3.5"></div>
+
+                <div class="grid grid-cols-2 gap-1.5 p-1 rounded-2xl bg-obsidian-card border border-obsidian-border">
+                    <button onclick="switchRecordsSubTab('prs')" id="subtab-prs" class="py-2 rounded-xl text-xs font-bold bg-neon/15 text-neon border border-neon/30 transition">رکوردهای شخصی (PR)</button>
+                    <button onclick="switchRecordsSubTab('history')" id="subtab-history" class="py-2 rounded-xl text-xs font-bold text-gray-400 transition">تاریخچه جلسات</button>
+                </div>
+
+                <div id="prs-container" class="space-y-3"></div>
+                <div id="history-container" class="hidden space-y-3"></div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation Bar (5 items) -->
+        <nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md bg-obsidian-card/95 backdrop-blur-xl border-t border-obsidian-border z-40 nav-safe">
+            <div class="grid grid-cols-5 h-16 px-0.5">
+                <button onclick="switchTab('programs')" id="nav-programs" class="flex flex-col items-center justify-center gap-1 text-neon transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h10"/>
+                    </svg>
+                    <span class="text-[9px] font-bold">برنامه‌ها</span>
+                </button>
+                <button onclick="switchTab('workout')" id="nav-workout" class="flex flex-col items-center justify-center gap-1 text-gray-400 transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 4v16M18 4v16M3 8h3M18 8h3M3 16h3M18 16h3M6 12h12"/>
+                    </svg>
+                    <span class="text-[9px] font-semibold">تمرین</span>
+                </button>
+                <button onclick="switchTab('nutrition')" id="nav-nutrition" class="flex flex-col items-center justify-center gap-1 text-gray-400 transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M8 7c0-2 4-4 4-4s4 2 4 4-2 5-4 5-4-3-4-5z"/>
+                    </svg>
+                    <span class="text-[9px] font-semibold">تغذیه</span>
+                </button>
+                <button onclick="switchTab('body')" id="nav-body" class="flex flex-col items-center justify-center gap-1 text-gray-400 transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <circle cx="12" cy="7" r="3"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 20a7 7 0 0114 0"/>
+                    </svg>
+                    <span class="text-[9px] font-semibold">بدن من</span>
+                </button>
+                <button onclick="switchTab('records')" id="nav-records" class="flex flex-col items-center justify-center gap-1 text-gray-400 transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                    </svg>
+                    <span class="text-[9px] font-semibold">رکوردها</span>
+                </button>
+            </div>
+        </nav>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- MODAL: REST TIMER                         -->
+    <!-- ========================================= -->
+    <div id="timer-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/80 backdrop-blur-sm p-2 sm:p-3">
+        <div class="w-full max-w-md rounded-t-3xl sm:rounded-3xl bg-obsidian-card border border-obsidian-border p-5 space-y-4 shadow-2xl max-h-[92vh] overflow-y-auto">
+            <div class="flex items-center justify-between">
+                <p id="timer-mode-label" class="text-xs font-bold text-neon bg-neon/10 border border-neon/30 px-3 py-1 rounded-full">تایمر استراحت بین ست</p>
+                <button onclick="closeModal('timer-modal')" class="text-gray-400 hover:text-white p-1">✕</button>
+            </div>
+
+            <div class="relative w-48 h-48 mx-auto flex items-center justify-center">
+                <svg class="w-full h-full -rotate-90" viewBox="0 0 200 200">
+                    <circle cx="100" cy="100" r="88" stroke="#18221C" stroke-width="10" fill="none" />
+                    <circle id="timer-ring" cx="100" cy="100" r="88" stroke="#39FF14" stroke-width="10" fill="none"
+                        stroke-linecap="round" stroke-dasharray="552.92" stroke-dashoffset="0"
+                        style="filter: drop-shadow(0 0 8px rgba(57, 255, 20, 0.6)); transition: stroke-dashoffset 0.35s linear;" />
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                    <span id="timer-display" class="text-4xl font-black text-white tabular-nums">۰۱:۰۰</span>
+                    <span id="timer-status" class="text-[11px] text-gray-400 mt-1">آماده شروع</span>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-center gap-2.5">
+                <button onclick="adjustTimer(-15)" class="px-3 py-2.5 rounded-2xl bg-obsidian-elevated border border-obsidian-border text-xs font-bold text-gray-200 active:scale-95">-۱۵s</button>
+                <button onclick="toggleTimer()" class="flex items-center gap-2 px-6 py-3 rounded-2xl bg-neon text-obsidian-bg font-extrabold text-sm shadow-neon-md active:scale-95">
+                    <svg id="timer-play-icon" class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <span id="timer-toggle-text">شروع</span>
+                </button>
+                <button onclick="adjustTimer(15)" class="px-3 py-2.5 rounded-2xl bg-obsidian-elevated border border-obsidian-border text-xs font-bold text-gray-200 active:scale-95">+۱۵s</button>
+                <button onclick="resetTimer()" class="p-3 rounded-2xl bg-obsidian-elevated border border-obsidian-border text-gray-300 active:scale-95" title="ریست">↺</button>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2">
+                <button onclick="setTimerPreset(30, 'استراحت کوتاه (۳۰s)')" class="py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs font-bold text-gray-200 hover:border-neon/50">۳۰ ثانیه</button>
+                <button onclick="setTimerPreset(60, 'استراحت استاندارد (۶۰s)')" class="py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs font-bold text-gray-200 hover:border-neon/50">۶۰ ثانیه</button>
+                <button onclick="setTimerPreset(90, 'استراحت قدرتی (۹۰s)')" class="py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs font-bold text-gray-200 hover:border-neon/50">۹۰ ثانیه</button>
+                <button onclick="setTimerPreset(120, 'استراحت سنگین (۱۲۰s)')" class="py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs font-bold text-gray-200 hover:border-neon/50">۱۲۰ ثانیه</button>
+                <button onclick="setTimerPreset(180, 'طناب / کاردیو (۳m)')" class="py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs font-bold text-neon hover:border-neon/50">۳ دقیقه</button>
+                <button onclick="setTimerPreset(300, 'هولاهوپ / کاردیو (۵m)')" class="py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs font-bold text-neon hover:border-neon/50">۵ دقیقه</button>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <input id="custom-timer-seconds" type="number" min="5" max="3600" placeholder="زمان دلخواه (ثانیه)" class="flex-1 px-3.5 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-sm text-white focus:border-neon focus:outline-none">
+                <button onclick="applyCustomTimer()" class="px-4 py-2.5 rounded-xl bg-neon/15 border border-neon/40 text-neon text-xs font-bold">اعمال</button>
+            </div>
+
+            <div class="rounded-2xl bg-obsidian-bg border border-obsidian-border p-3.5 space-y-3">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <p class="text-xs font-bold text-white">شروع خودکار پس از تیک ست</p>
+                        <p class="text-[10px] text-gray-400">باز شدن تایمر استراحت بعد از هر ست</p>
+                    </div>
+                    <button id="auto-rest-toggle" onclick="toggleAutoRest()" class="w-12 h-7 rounded-full bg-neon p-1 transition flex items-center justify-end">
+                        <span class="w-5 h-5 rounded-full bg-obsidian-bg block"></span>
+                    </button>
+                </div>
+                <div class="flex items-center justify-between">
+                    <div>
+                        <p class="text-xs font-bold text-white">لرزش هنگام پایان تایمر</p>
+                        <p class="text-[10px] text-gray-400">ویبره گوشی در کنار بوق صوتی</p>
+                    </div>
+                    <button id="vibration-toggle" onclick="toggleVibration()" class="w-12 h-7 rounded-full bg-neon p-1 transition flex items-center justify-end">
+                        <span class="w-5 h-5 rounded-full bg-obsidian-bg block"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- MODAL: ADD CUSTOM FOOD                    -->
+    <!-- ========================================= -->
+    <div id="custom-food-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/80 backdrop-blur-sm p-2 sm:p-3">
+        <div class="w-full max-w-md rounded-t-3xl sm:rounded-3xl bg-obsidian-card border border-obsidian-border p-5 space-y-3.5 shadow-2xl max-h-[90vh] overflow-y-auto">
+            <div class="flex items-center justify-between">
+                <h3 class="text-base font-extrabold text-white">افزودن غذای دلخواه به دیتابیس</h3>
+                <button onclick="closeModal('custom-food-modal')" class="text-gray-400 hover:text-white p-1">✕</button>
+            </div>
+            <div class="space-y-2.5">
+                <input id="cf-name" type="text" placeholder="نام غذا (مثلاً: املت پروتئینی)" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs text-white focus:border-neon focus:outline-none">
+                <p class="text-[10px] text-gray-400">مقادیر به ازای ۱۰۰ گرم (یا ۱ عدد/پیمانه):</p>
+                <div class="grid grid-cols-2 gap-2">
+                    <input id="cf-cal" type="number" min="0" placeholder="کالری (kcal)" class="px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs text-white text-center focus:border-neon focus:outline-none">
+                    <input id="cf-pro" type="number" step="0.1" min="0" placeholder="پروتئین (g)" class="px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs text-white text-center focus:border-neon focus:outline-none">
+                    <input id="cf-carb" type="number" step="0.1" min="0" placeholder="کربوهیدرات (g)" class="px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs text-white text-center focus:border-neon focus:outline-none">
+                    <input id="cf-fat" type="number" step="0.1" min="0" placeholder="چربی (g)" class="px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs text-white text-center focus:border-neon focus:outline-none">
+                </div>
+                <div class="grid grid-cols-2 gap-2">
+                    <select id="cf-unit" class="px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs text-white focus:border-neon focus:outline-none">
+                        <option value="100g">به ازای ۱۰۰ گرم</option>
+                        <option value="unit">به ازای ۱ عدد/پیمانه</option>
+                    </select>
+                    <input id="cf-unit-grams" type="number" min="1" value="100" placeholder="وزن هر واحد (گرم)" class="px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs text-white text-center focus:border-neon focus:outline-none">
+                </div>
+            </div>
+            <button onclick="saveCustomFood()" class="w-full py-3 rounded-2xl bg-neon text-obsidian-bg font-extrabold text-xs shadow-neon-sm active:scale-95">ذخیره در دیتابیس</button>
+        </div>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- MODAL: FULL BODY MEASUREMENTS FORM        -->
+    <!-- ========================================= -->
+    <div id="body-measure-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/80 backdrop-blur-sm p-2 sm:p-3">
+        <div class="w-full max-w-md rounded-t-3xl sm:rounded-3xl bg-obsidian-card border border-obsidian-border p-5 space-y-3.5 shadow-2xl max-h-[90vh] overflow-y-auto">
+            <div class="flex items-center justify-between">
+                <h3 class="text-base font-extrabold text-white">ثبت اندازه‌گیری‌های بدن</h3>
+                <button onclick="closeModal('body-measure-modal')" class="text-gray-400 hover:text-white p-1">✕</button>
+            </div>
+            <div class="grid grid-cols-2 gap-2.5 text-xs">
+                <div><label class="text-[10px] text-gray-400">وزن بدن (kg) *</label><input id="bm-weight" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+                <div><label class="text-[10px] text-gray-400">درصد چربی (%)</label><input id="bm-bodyFat" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+                <div><label class="text-[10px] text-gray-400">دور گردن (cm)</label><input id="bm-neck" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+                <div><label class="text-[10px] text-gray-400">دور شانه (cm)</label><input id="bm-shoulder" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+                <div><label class="text-[10px] text-gray-400">دور سینه (cm)</label><input id="bm-chest" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+                <div><label class="text-[10px] text-gray-400">دور باسن (cm)</label><input id="bm-hip" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+                <div><label class="text-[10px] text-gray-400">دور بازوی راست (cm)</label><input id="bm-bicepR" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+                <div><label class="text-[10px] text-gray-400">دور بازوی چپ (cm)</label><input id="bm-bicepL" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+                <div><label class="text-[10px] text-gray-400">دور ساعد راست (cm)</label><input id="bm-forearmR" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+                <div><label class="text-[10px] text-gray-400">دور ساعد چپ (cm)</label><input id="bm-forearmL" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+                <div><label class="text-[10px] text-gray-400">دور کمر (cm)</label><input id="bm-waist" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+                <div><label class="text-[10px] text-gray-400">دور شکم (cm)</label><input id="bm-abdomen" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+                <div><label class="text-[10px] text-gray-400">دور ران راست (cm)</label><input id="bm-thighR" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+                <div><label class="text-[10px] text-gray-400">دور ران چپ (cm)</label><input id="bm-thighL" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+                <div><label class="text-[10px] text-gray-400">دور ساق راست (cm)</label><input id="bm-calfR" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+                <div><label class="text-[10px] text-gray-400">دور ساق چپ (cm)</label><input id="bm-calfL" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-obsidian-bg border border-obsidian-border text-white text-center focus:border-neon focus:outline-none"></div>
+            </div>
+            <button onclick="saveBodyMeasurement()" class="w-full py-3.5 rounded-2xl bg-neon text-obsidian-bg font-extrabold text-sm shadow-neon-md active:scale-95">ذخیره اندازه‌گیری</button>
+        </div>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- MODAL: PROGRAM CREATE/EDIT                -->
+    <!-- ========================================= -->
+    <div id="program-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/80 backdrop-blur-sm p-2 sm:p-3">
+        <div class="w-full max-w-md rounded-t-3xl sm:rounded-3xl bg-obsidian-card border border-obsidian-border p-5 space-y-4 shadow-2xl max-h-[90vh] overflow-y-auto">
+            <div class="w-10 h-1 rounded-full bg-obsidian-border mx-auto sm:hidden"></div>
+            <div class="flex items-center justify-between">
+                <h3 id="program-modal-title" class="text-base font-extrabold text-white">ساخت برنامه جدید</h3>
+                <button onclick="closeModal('program-modal')" class="text-gray-400 hover:text-white p-1">✕</button>
+            </div>
+            <input type="hidden" id="prog-edit-id">
+            <div class="space-y-3">
+                <div>
+                    <label class="block text-xs text-gray-300 font-semibold mb-1.5">نام برنامه *</label>
+                    <input id="prog-name" type="text" placeholder="مثلاً: روز سینه و جلو بازو" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-sm text-white focus:border-neon focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-xs text-gray-300 font-semibold mb-1.5">توضیحات یا یادداشت (اختیاری)</label>
+                    <textarea id="prog-notes" rows="2" placeholder="مثلاً: تمرکز روی کنترل حرکت و استراحت ۶۰ ثانیه" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-sm text-white focus:border-neon focus:outline-none"></textarea>
+                </div>
+                <div>
+                    <label class="block text-xs text-gray-300 font-semibold mb-2">روزهای تمرین</label>
+                    <div id="prog-days-picker" class="grid grid-cols-4 gap-2"></div>
+                </div>
+            </div>
+            <button onclick="saveProgram()" class="w-full py-3.5 rounded-2xl bg-neon text-obsidian-bg font-extrabold text-sm shadow-neon-md active:scale-95 transition">ذخیره برنامه</button>
+        </div>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- MODAL: PROGRAM DETAIL & REORDER           -->
+    <!-- ========================================= -->
+    <div id="program-detail-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/80 backdrop-blur-sm p-2 sm:p-3">
+        <div class="w-full max-w-md rounded-t-3xl sm:rounded-3xl bg-obsidian-card border border-obsidian-border p-5 space-y-4 shadow-2xl max-h-[90vh] flex flex-col">
+            <div class="w-10 h-1 rounded-full bg-obsidian-border mx-auto sm:hidden shrink-0"></div>
+            <div class="flex items-start justify-between gap-2 shrink-0">
+                <div>
+                    <h3 id="detail-prog-name" class="text-base font-extrabold text-white"></h3>
+                    <p id="detail-prog-notes" class="text-[11px] text-gray-400 mt-0.5"></p>
+                </div>
+                <button onclick="closeModal('program-detail-modal')" class="text-gray-400 hover:text-white p-1">✕</button>
+            </div>
+            <div id="detail-exercises-list" class="flex-1 overflow-y-auto space-y-2.5 pr-0.5"></div>
+            <div class="grid grid-cols-2 gap-2.5 pt-2 border-t border-obsidian-border shrink-0">
+                <button onclick="openExerciseModal()" class="py-3 rounded-2xl bg-obsidian-elevated border border-neon/40 text-neon font-bold text-xs active:scale-95 transition">+ افزودن حرکت</button>
+                <button onclick="startWorkoutFromDetail()" class="py-3 rounded-2xl bg-neon text-obsidian-bg font-extrabold text-xs shadow-neon-sm active:scale-95 transition">شروع تمرین</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- MODAL: ADD / EDIT EXERCISE                -->
+    <!-- ========================================= -->
+    <div id="exercise-modal" class="fixed inset-0 z-[60] hidden items-end sm:items-center justify-center bg-black/80 backdrop-blur-sm p-2 sm:p-3">
+        <div class="w-full max-w-md rounded-t-3xl sm:rounded-3xl bg-obsidian-card border border-obsidian-border p-5 space-y-3.5 shadow-2xl max-h-[92vh] overflow-y-auto">
+            <div class="w-10 h-1 rounded-full bg-obsidian-border mx-auto sm:hidden"></div>
+            <div class="flex items-center justify-between">
+                <h3 id="exercise-modal-title" class="text-base font-extrabold text-white">افزودن حرکت جدید</h3>
+                <button onclick="closeModal('exercise-modal')" class="text-gray-400 hover:text-white p-1">✕</button>
+            </div>
+            <input type="hidden" id="ex-edit-id">
+            <div class="space-y-3">
+                <div>
+                    <label class="block text-xs text-gray-300 font-semibold mb-1">نام حرکت *</label>
+                    <input id="ex-name" type="text" placeholder="مثلاً: پرس سینه هالتر" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-sm text-white focus:border-neon focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-xs text-gray-300 font-semibold mb-1">وسیله تمرینی</label>
+                    <input id="ex-equip" type="text" placeholder="هالتر، دمبل، بارفیکس، کش..." class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-sm text-white focus:border-neon focus:outline-none">
+                    <div class="flex flex-wrap gap-1.5 mt-1.5">
+                        <button type="button" onclick="setEquipChip('هالتر ۱۸۰')" class="text-[10px] px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-gray-300 hover:border-neon/50">هالتر ۱۸۰</button>
+                        <button type="button" onclick="setEquipChip('هالتر ۱۲۰')" class="text-[10px] px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-gray-300 hover:border-neon/50">هالتر ۱۲۰</button>
+                        <button type="button" onclick="setEquipChip('میله EZ')" class="text-[10px] px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-gray-300 hover:border-neon/50">میله EZ</button>
+                        <button type="button" onclick="setEquipChip('دمبل')" class="text-[10px] px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-gray-300 hover:border-neon/50">دمبل</button>
+                        <button type="button" onclick="setEquipChip('بارفیکس')" class="text-[10px] px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-gray-300 hover:border-neon/50">بارفیکس</button>
+                        <button type="button" onclick="setEquipChip('کش')" class="text-[10px] px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-gray-300 hover:border-neon/50">کش</button>
+                    </div>
+                </div>
+                <div class="grid grid-cols-3 gap-2.5">
+                    <div>
+                        <label class="block text-xs text-gray-300 font-semibold mb-1">تعداد ست</label>
+                        <input id="ex-sets" type="number" min="1" max="20" value="3" class="w-full px-3 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-sm text-white text-center focus:border-neon focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-300 font-semibold mb-1">تکرار هدف</label>
+                        <input id="ex-reps" type="text" value="12" class="w-full px-3 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-sm text-white text-center focus:border-neon focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-300 font-semibold mb-1">وزنه (kg)</label>
+                        <input id="ex-weight" type="number" step="0.5" min="0" value="0" class="w-full px-3 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-sm text-white text-center focus:border-neon focus:outline-none">
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-2.5">
+                    <div>
+                        <label class="block text-xs text-gray-300 font-semibold mb-1">نوع ست پیش‌فرض</label>
+                        <select id="ex-set-type" class="w-full px-3 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs text-white focus:border-neon focus:outline-none">
+                            <option value="working">اصلی</option>
+                            <option value="warmup">گرم‌کردن</option>
+                            <option value="drop">دراپ‌ست</option>
+                            <option value="failure">شکست</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-300 font-semibold mb-1">RPE / RIR (اختیاری)</label>
+                        <input id="ex-rpe" type="text" placeholder="مثلاً: RPE 8.5" class="w-full px-3 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-xs text-white focus:border-neon focus:outline-none">
+                    </div>
+                </div>
+            </div>
+            <button onclick="saveExercise()" class="w-full py-3.5 rounded-2xl bg-neon text-obsidian-bg font-extrabold text-sm shadow-neon-md active:scale-95 transition">ذخیره حرکت</button>
+        </div>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- MODAL: PLATE & DUMBBELL CALCULATOR        -->
+    <!-- ========================================= -->
+    <div id="calc-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/80 backdrop-blur-sm p-2 sm:p-3">
+        <div class="w-full max-w-md rounded-t-3xl sm:rounded-3xl bg-obsidian-card border border-obsidian-border p-5 space-y-4 shadow-2xl max-h-[90vh] overflow-y-auto">
+            <div class="w-10 h-1 rounded-full bg-obsidian-border mx-auto sm:hidden"></div>
+            <div class="flex items-center justify-between">
+                <div>
+                    <h3 class="text-base font-extrabold text-white">ماشین‌حساب صفحه و دمبل</h3>
+                    <p class="text-[10px] text-gray-400">چیدمان دوطرفه هالتر ۱۸۰، ۱۲۰، EZ و دمبل‌های جفتی</p>
+                </div>
+                <button onclick="closeModal('calc-modal')" class="text-gray-400 hover:text-white p-1">✕</button>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+                <button onclick="setCalcMode('barbell')" id="calc-mode-barbell" class="py-2 rounded-xl text-xs font-bold bg-neon/15 text-neon border border-neon/35">هالتر و EZ</button>
+                <button onclick="setCalcMode('dumbbell')" id="calc-mode-dumbbell" class="py-2 rounded-xl text-xs font-bold bg-obsidian-bg text-gray-400 border border-obsidian-border">دمبل‌های جفتی</button>
+            </div>
+            <div id="calc-barbell-panel" class="space-y-3">
+                <div class="grid grid-cols-3 gap-2">
+                    <button onclick="setBarWeight(20, this)" class="calc-bar-btn py-2 rounded-xl bg-neon/15 text-neon border border-neon/40 text-xs font-bold">۱۸۰ سانت (۲۰kg)</button>
+                    <button onclick="setBarWeight(12, this)" class="calc-bar-btn py-2 rounded-xl bg-obsidian-bg text-gray-300 border border-obsidian-border text-xs font-bold">۱۲۰ سانت (۱۲kg)</button>
+                    <button onclick="setBarWeight(10, this)" class="calc-bar-btn py-2 rounded-xl bg-obsidian-bg text-gray-300 border border-obsidian-border text-xs font-bold">میله EZ (۱۰kg)</button>
+                </div>
+                <div>
+                    <label class="block text-xs text-gray-300 font-semibold mb-1">وزنه کل هدف (kg)</label>
+                    <input id="calc-target-kg" type="number" step="0.5" min="0" value="60" oninput="renderCalculator()" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-sm text-white text-center focus:border-neon focus:outline-none">
+                </div>
+                <div id="calc-plates-result" class="rounded-2xl bg-obsidian-bg border border-obsidian-border p-4 space-y-2"></div>
+            </div>
+            <div id="calc-dumbbell-panel" class="hidden space-y-3">
+                <p class="text-xs text-gray-300">دمبل‌های جفتی موجود شما (جمع دو دست):</p>
+                <div id="calc-db-list" class="grid grid-cols-2 gap-2"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- MODAL: BACKUP & RESTORE                   -->
+    <!-- ========================================= -->
+    <div id="backup-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/80 backdrop-blur-sm p-2 sm:p-3">
+        <div class="w-full max-w-md rounded-t-3xl sm:rounded-3xl bg-obsidian-card border border-obsidian-border p-5 space-y-4 shadow-2xl max-h-[90vh] overflow-y-auto">
+            <div class="w-10 h-1 rounded-full bg-obsidian-border mx-auto sm:hidden"></div>
+            <div class="flex items-center justify-between">
+                <div>
+                    <h3 class="text-base font-extrabold text-white">پشتیبان‌گیری و امنیت داده</h3>
+                    <p class="text-[10px] text-gray-400">ذخیره امن قبل از آپدیت یا انتقال به گوشی جدید</p>
+                </div>
+                <button onclick="closeModal('backup-modal')" class="text-gray-400 hover:text-white p-1">✕</button>
+            </div>
+            <div class="rounded-2xl bg-obsidian-bg border border-obsidian-border p-3.5 flex items-center justify-between">
+                <div>
+                    <p class="text-xs font-bold text-white">حجم مصرفی حافظه (localStorage)</p>
+                    <p id="storage-meta" class="text-[10px] text-gray-400 mt-0.5">نسخه اسکیما v4</p>
+                </div>
+                <span id="storage-usage-badge" class="text-xs font-extrabold text-neon tabular-nums">۰ KB</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2.5">
+                <button onclick="exportJSONBackup()" class="py-3 rounded-2xl bg-neon text-obsidian-bg font-extrabold text-xs shadow-neon-sm active:scale-95 transition">خروجی JSON</button>
+                <button onclick="exportCSVLogs()" class="py-3 rounded-2xl bg-obsidian-elevated border border-neon/40 text-neon font-bold text-xs active:scale-95 transition">خروجی CSV تاریخچه</button>
+            </div>
+            <div class="space-y-2">
+                <label class="block text-xs text-gray-300 font-semibold">بازیابی از فایل پشتیبان JSON</label>
+                <input id="import-json-file" type="file" accept=".json,application/json" onchange="importJSONBackup(event)" class="w-full text-xs text-gray-300 file:mr-0 file:ml-3 file:py-2 file:px-3 file:rounded-xl file:border-0 file:bg-obsidian-elevated file:text-neon file:font-bold">
+            </div>
+            <div class="pt-2 border-t border-obsidian-border">
+                <button onclick="resetAllData()" class="w-full py-2.5 rounded-xl bg-red-500/10 border border-red-500/30 text-red-400 text-xs font-bold">پاکسازی کامل تمام داده‌ها</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- MODAL: SESSION SUMMARY                    -->
+    <!-- ========================================= -->
+    <div id="summary-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/80 backdrop-blur-sm p-2 sm:p-3">
+        <div class="w-full max-w-md rounded-t-3xl sm:rounded-3xl bg-obsidian-card border border-neon/40 p-5 space-y-4 shadow-neon-md">
+            <div class="text-center space-y-1">
+                <span class="inline-block text-[10px] font-extrabold px-3 py-1 rounded-full bg-neon/15 text-neon border border-neon/30">تمرین ثبت شد</span>
+                <h3 id="summary-title" class="text-lg font-black text-white"></h3>
+            </div>
+            <div id="summary-stats" class="grid grid-cols-3 gap-2 text-center"></div>
+            <div id="summary-exercises" class="space-y-1.5 max-h-48 overflow-y-auto"></div>
+            <button onclick="closeModal('summary-modal')" class="w-full py-3.5 rounded-2xl bg-neon text-obsidian-bg font-extrabold text-sm">عالی، ادامه</button>
+        </div>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- MODAL: MANUAL PR ENTRY                    -->
+    <!-- ========================================= -->
+    <div id="pr-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/80 backdrop-blur-sm p-2 sm:p-3">
+        <div class="w-full max-w-md rounded-t-3xl sm:rounded-3xl bg-obsidian-card border border-obsidian-border p-5 space-y-4 shadow-2xl">
+            <div class="flex items-center justify-between">
+                <h3 class="text-base font-extrabold text-white">ثبت رکورد شخصی جدید (PR)</h3>
+                <button onclick="closeModal('pr-modal')" class="text-gray-400 hover:text-white p-1">✕</button>
+            </div>
+            <div class="space-y-3">
+                <div>
+                    <label class="block text-xs text-gray-300 font-semibold mb-1">نام حرکت *</label>
+                    <input id="pr-name" type="text" placeholder="مثلاً: پرس سینه هالتر" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-sm text-white focus:border-neon focus:outline-none">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs text-gray-300 font-semibold mb-1">وزنه (kg) *</label>
+                        <input id="pr-weight" type="number" step="0.5" min="0" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-sm text-white text-center focus:border-neon focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-300 font-semibold mb-1">تکرار</label>
+                        <input id="pr-reps" type="number" min="1" value="1" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-sm text-white text-center focus:border-neon focus:outline-none">
+                    </div>
+                </div>
+            </div>
+            <button onclick="saveManualPR()" class="w-full py-3.5 rounded-2xl bg-neon text-obsidian-bg font-extrabold text-sm shadow-neon-md active:scale-95 transition">ثبت رکورد</button>
+        </div>
+    </div>
+
+    <!-- ========================================= -->
+    <!-- MODAL: CONFIRM ACTION                     -->
+    <!-- ========================================= -->
+    <div id="confirm-modal" class="fixed inset-0 z-[70] hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+        <div class="w-full max-w-xs rounded-3xl bg-obsidian-card border border-obsidian-border p-5 text-center space-y-4 shadow-2xl">
+            <div>
+                <h3 id="confirm-title" class="text-base font-bold text-white">حذف شود؟</h3>
+                <p id="confirm-message" class="text-xs text-gray-400 mt-1">این عمل قابل بازگشت نیست.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-2.5">
+                <button onclick="closeModal('confirm-modal')" class="py-2.5 rounded-xl bg-obsidian-elevated border border-obsidian-border text-xs font-bold text-gray-300">انصراف</button>
+                <button id="confirm-action-btn" class="py-2.5 rounded-xl bg-red-500 text-white text-xs font-bold">بله، حذف کن</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ============================================================
+        // CONSTANTS & SCHEMA MIGRATION (v4)
+        // ============================================================
+        const STORAGE_KEY = 'neonfit_custom_v4';
+        const LEGACY_KEYS = ['neonfit_custom_v3', 'neonfit_custom_v2', 'neonfit_custom_v1'];
+        const SCHEMA_VERSION = 4;
+
+        const WEEK_DAYS = [
+            { id: 'sat', short: 'ش', full: 'شنبه' },
+            { id: 'sun', short: 'ی', full: 'یکشنبه' },
+            { id: 'mon', short: 'د', full: 'دوشنبه' },
+            { id: 'tue', short: 'س', full: 'سه‌شنبه' },
+            { id: 'wed', short: 'چ', full: 'چهارشنبه' },
+            { id: 'thu', short: 'پ', full: 'پنجشنبه' },
+            { id: 'fri', short: 'ج', full: 'جمعه' },
+        ];
+
+        const SET_TYPES = {
+            working: { label: 'اصلی', cls: 'bg-neon/15 text-neon border-neon/35' },
+            warmup:  { label: 'گرم‌کردن', cls: 'bg-amber-500/15 text-amber-300 border-amber-500/35' },
+            drop:    { label: 'دراپ‌ست', cls: 'bg-cyan-500/15 text-cyan-300 border-cyan-500/35' },
+            failure: { label: 'شکست', cls: 'bg-rose-500/15 text-rose-300 border-rose-500/35' },
+        };
+        const SET_TYPE_ORDER = ['working', 'warmup', 'drop', 'failure'];
+
+        const toFa = (val) => String(val).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+        const toEnDigits = (str) => String(str).replace(/[۰-۹]/g, d => '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+        const uid = (prefix = 'id') => `${prefix}_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`;
+        const getTodayDayId = () => ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'][new Date().getDay()];
+        const getPersianDate = () => {
+            try { return new Intl.DateTimeFormat('fa-IR', { year: 'numeric', month: 'short', day: 'numeric' }).format(new Date()); }
+            catch (e) { return new Date().toLocaleDateString('fa-IR'); }
+        };
+        const estimateEpley1RM = (weight, reps) => {
+            const w = parseFloat(weight) || 0;
+            const r = parseInt(reps) || 1;
+            if (w <= 0) return 0;
+            if (r <= 1) return w;
+            return Math.round((w * (1 + r / 30)) * 10) / 10;
+        };
+        const escapeHtml = (str) => String(str || '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+
+        function defaultState() {
+            return {
+                schemaVersion: SCHEMA_VERSION,
+                programs: [],
+                activeSession: null,
+                prs: [],
+                history: [],
+                autoRest: true,
+                vibration: true,
+                restSeconds: 60,
+                bodyProfile: { age: 25, height: 178, gender: 'male', activity: 1.55, goal: 'maintain' },
+                measurements: [],
+                nutritionLogs: {},
+                waterLogs: {},
+                customFoods: [],
+            };
+        }
+
+        function migrateParsed(parsed) {
+            const base = defaultState();
+            return {
+                schemaVersion: SCHEMA_VERSION,
+                programs: Array.isArray(parsed.programs) ? parsed.programs : [],
+                activeSession: parsed.activeSession || null,
+                prs: Array.isArray(parsed.prs) ? parsed.prs : [],
+                history: Array.isArray(parsed.history) ? parsed.history : [],
+                autoRest: typeof parsed.autoRest === 'boolean' ? parsed.autoRest : true,
+                vibration: typeof parsed.vibration === 'boolean' ? parsed.vibration : true,
+                restSeconds: parsed.restSeconds || 60,
+                bodyProfile: parsed.bodyProfile ? { ...base.bodyProfile, ...parsed.bodyProfile } : base.bodyProfile,
+                measurements: Array.isArray(parsed.measurements) ? parsed.measurements : [],
+                nutritionLogs: parsed.nutritionLogs && typeof parsed.nutritionLogs === 'object' ? parsed.nutritionLogs : {},
+                waterLogs: parsed.waterLogs && typeof parsed.waterLogs === 'object' ? parsed.waterLogs : {},
+                customFoods: Array.isArray(parsed.customFoods) ? parsed.customFoods : [],
+            };
+        }
+
+        function loadState() {
+            try {
+                let raw = localStorage.getItem(STORAGE_KEY);
+                if (!raw) {
+                    for (const k of LEGACY_KEYS) {
+                        const legacy = localStorage.getItem(k);
+                        if (legacy) { raw = legacy; break; }
+                    }
+                }
+                if (raw) {
+                    const migrated = migrateParsed(JSON.parse(raw));
+                    localStorage.setItem(STORAGE_KEY, JSON.stringify(migrated));
+                    return migrated;
+                }
+            } catch (e) { console.error('Load state error:', e); }
+            return defaultState();
+        }
+
+        let state = loadState();
+        let selectedDayFilter = null;
+        let detailProgramId = null;
+        let currentRecordsSubTab = 'prs';
+        let confirmCallback = null;
+        let undoSnapshot = null;
+        let undoTimer = null;
+
+        function saveState() {
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+            catch (e) { showToast('خطا در ذخیره‌سازی حافظه'); }
+        }
+
+        // ============================================================
+        // TOAST + UNDO, MODALS, CONFIRM
+        // ============================================================
+        let toastTimeout = null;
+        function showToast(msg, canUndo = false) {
+            const toast = document.getElementById('toast');
+            const undoBtn = document.getElementById('toast-undo-btn');
+            document.getElementById('toast-text').textContent = msg;
+            undoBtn.classList.toggle('hidden', !canUndo);
+            toast.classList.remove('opacity-0', '-translate-y-3');
+            toast.classList.add('opacity-100', 'translate-y-0');
+            if (toastTimeout) clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('opacity-0', '-translate-y-3');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }, canUndo ? 4200 : 2400);
+        }
+
+        function armUndo(label) {
+            undoSnapshot = JSON.parse(JSON.stringify(state));
+            if (undoTimer) clearTimeout(undoTimer);
+            undoTimer = setTimeout(() => { undoSnapshot = null; }, 4500);
+            showToast(label, true);
+        }
+
+        function triggerUndo() {
+            if (!undoSnapshot) return;
+            state = undoSnapshot;
+            undoSnapshot = null;
+            saveState();
+            renderProgramsView();
+            renderWorkoutView();
+            renderNutritionView();
+            renderBodyView();
+            renderRecordsView();
+            if (detailProgramId) renderProgramDetail();
+            showToast('تغییر بازگردانی شد');
+        }
+
+        function openModal(id) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            el.classList.remove('hidden');
+            el.classList.add('flex');
+        }
+        function closeModal(id) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            el.classList.add('hidden');
+            el.classList.remove('flex');
+        }
+        function askConfirm(title, message, onConfirm) {
+            document.getElementById('confirm-title').textContent = title;
+            document.getElementById('confirm-message').textContent = message;
+            confirmCallback = onConfirm;
+            openModal('confirm-modal');
+        }
+        document.getElementById('confirm-action-btn').addEventListener('click', () => {
+            if (typeof confirmCallback === 'function') confirmCallback();
+            confirmCallback = null;
+            closeModal('confirm-modal');
+        });
+
+        // ============================================================
+        // NAVIGATION
+        // ============================================================
+        function switchTab(tab) {
+            ['programs', 'workout', 'nutrition', 'body', 'records'].forEach(t => {
+                const view = document.getElementById(`view-${t}`);
+                if (view) view.classList.toggle('hidden', t !== tab);
+                const btn = document.getElementById(`nav-${t}`);
+                if (btn) {
+                    btn.classList.toggle('text-neon', t === tab);
+                    btn.classList.toggle('text-gray-400', t !== tab);
+                }
+            });
+            if (tab === 'programs') renderProgramsView();
+            if (tab === 'workout') renderWorkoutView();
+            if (tab === 'nutrition') renderNutritionView();
+            if (tab === 'body') renderBodyView();
+            if (tab === 'records') renderRecordsView();
+        }
+
+        // ============================================================
+        // TAB 1: PROGRAMS & EXERCISES CRUD
+        // ============================================================
+        function renderProgramsView() {
+            const todayId = getTodayDayId();
+            const strip = document.getElementById('weekly-strip');
+            strip.innerHTML = WEEK_DAYS.map(d => {
+                const hasProg = state.programs.some(p => (p.days || []).includes(d.id));
+                const isSelected = selectedDayFilter === d.id;
+                const isToday = todayId === d.id;
+                return `
+                    <button onclick="toggleDayFilter('${d.id}')" class="flex flex-col items-center py-2 rounded-xl border transition ${
+                        isSelected ? 'bg-neon text-obsidian-bg border-neon font-extrabold shadow-neon-sm'
+                        : isToday ? 'bg-neon/10 border-neon/50 text-neon font-bold'
+                        : 'bg-obsidian-bg border-obsidian-border text-gray-400 hover:border-neon/30'
+                    }">
+                        <span class="text-[11px]">${d.short}</span>
+                        <span class="w-1.5 h-1.5 rounded-full mt-1 ${hasProg ? (isSelected ? 'bg-obsidian-bg' : 'bg-neon') : 'bg-transparent'}"></span>
+                    </button>
+                `;
+            }).join('');
+
+            const clearBtn = document.getElementById('clear-day-filter-btn');
+            clearBtn.classList.toggle('hidden', !selectedDayFilter);
+
+            const filtered = selectedDayFilter
+                ? state.programs.filter(p => (p.days || []).includes(selectedDayFilter))
+                : state.programs;
+
+            const dayObj = WEEK_DAYS.find(d => d.id === selectedDayFilter);
+            document.getElementById('programs-list-title').textContent = dayObj ? `برنامه‌های ${dayObj.full}` : 'برنامه‌های من';
+            document.getElementById('programs-count-label').textContent = `${toFa(filtered.length)} برنامه`;
+
+            const container = document.getElementById('programs-container');
+            if (filtered.length === 0) {
+                container.innerHTML = `
+                    <div class="rounded-3xl bg-obsidian-card border border-dashed border-obsidian-border p-8 text-center space-y-3">
+                        <div class="w-14 h-14 rounded-2xl bg-neon/10 border border-neon/30 flex items-center justify-center mx-auto text-neon text-2xl font-black">+</div>
+                        <h3 class="text-sm font-extrabold text-white">${selectedDayFilter ? 'برای این روز برنامه‌ای ثبت نشده است' : 'هنوز برنامه‌ای نساخته‌اید'}</h3>
+                        <p class="text-xs text-gray-400 leading-relaxed">هیچ برنامه اجباری یا از پیش تعیین‌شده‌ای وجود ندارد. برنامه دلخواه خودتان را بسازید و حرکات را اضافه کنید.</p>
+                        <button onclick="openProgramModal()" class="px-4 py-2.5 rounded-xl bg-neon text-obsidian-bg text-xs font-extrabold shadow-neon-sm active:scale-95">+ ساخت اولین برنامه</button>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = filtered.map(p => {
+                const dayBadges = (p.days || []).map(id => {
+                    const found = WEEK_DAYS.find(d => d.id === id);
+                    return found ? `<span class="text-[10px] px-2 py-0.5 rounded-md bg-obsidian-bg border border-obsidian-border text-gray-300">${found.full}</span>` : '';
+                }).join('');
+                const exCount = (p.exercises || []).length;
+                return `
+                    <div class="rounded-2xl bg-obsidian-card border border-obsidian-border p-4 space-y-3 hover:border-neon/40 transition">
+                        <div class="flex items-start justify-between gap-2">
+                            <div class="min-w-0 cursor-pointer" onclick="openProgramDetail('${p.id}')">
+                                <h3 class="text-sm font-extrabold text-white truncate">${escapeHtml(p.name)}</h3>
+                                ${p.notes ? `<p class="text-[11px] text-gray-400 mt-0.5 line-clamp-1">${escapeHtml(p.notes)}</p>` : ''}
+                            </div>
+                            <div class="flex items-center gap-1 shrink-0">
+                                <button onclick="duplicateProgram('${p.id}')" title="کپی" class="px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-[10px] text-gray-300 hover:text-neon">کپی</button>
+                                <button onclick="openProgramModal('${p.id}')" title="ویرایش" class="px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-[10px] text-gray-300 hover:text-neon">ویرایش</button>
+                                <button onclick="deleteProgram('${p.id}')" title="حذف" class="px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-[10px] text-red-400">حذف</button>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-1.5">
+                            <span class="text-[10px] px-2 py-0.5 rounded-md bg-neon/10 border border-neon/25 text-neon font-bold">${toFa(exCount)} حرکت</span>
+                            ${dayBadges}
+                        </div>
+                        <div class="grid grid-cols-2 gap-2 pt-1">
+                            <button onclick="openProgramDetail('${p.id}')" class="py-2 rounded-xl bg-obsidian-elevated border border-obsidian-border text-xs font-bold text-gray-200 hover:border-neon/40">مدیریت حرکات</button>
+                            <button onclick="startWorkout('${p.id}')" class="py-2 rounded-xl bg-neon text-obsidian-bg text-xs font-extrabold shadow-neon-sm active:scale-95">شروع تمرین</button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function toggleDayFilter(dayId) {
+            selectedDayFilter = selectedDayFilter === dayId ? null : dayId;
+            renderProgramsView();
+        }
+
+        function openProgramModal(editId = null) {
+            const editProg = editId ? state.programs.find(p => p.id === editId) : null;
+            document.getElementById('program-modal-title').textContent = editProg ? 'ویرایش برنامه' : 'ساخت برنامه جدید';
+            document.getElementById('prog-edit-id').value = editProg ? editProg.id : '';
+            document.getElementById('prog-name').value = editProg ? editProg.name : '';
+            document.getElementById('prog-notes').value = editProg ? (editProg.notes || '') : '';
+            const selectedDays = new Set(editProg ? (editProg.days || []) : []);
+            document.getElementById('prog-days-picker').innerHTML = WEEK_DAYS.map(d => `
+                <button type="button" data-day="${d.id}" onclick="this.classList.toggle('active-day'); this.className = this.classList.contains('active-day') ? 'active-day py-2 rounded-xl text-xs font-bold bg-neon text-obsidian-bg border border-neon' : 'py-2 rounded-xl text-xs font-bold bg-obsidian-bg text-gray-300 border border-obsidian-border'" class="${selectedDays.has(d.id) ? 'active-day py-2 rounded-xl text-xs font-bold bg-neon text-obsidian-bg border border-neon' : 'py-2 rounded-xl text-xs font-bold bg-obsidian-bg text-gray-300 border border-obsidian-border'}">${d.full}</button>
+            `).join('');
+            openModal('program-modal');
+        }
+
+        function saveProgram() {
+            const name = document.getElementById('prog-name').value.trim();
+            if (!name) { showToast('لطفاً نام برنامه را وارد کنید'); return; }
+            const notes = document.getElementById('prog-notes').value.trim();
+            const days = Array.from(document.querySelectorAll('#prog-days-picker .active-day')).map(b => b.dataset.day);
+            const editId = document.getElementById('prog-edit-id').value;
+
+            if (editId) {
+                const prog = state.programs.find(p => p.id === editId);
+                if (prog) { prog.name = name; prog.notes = notes; prog.days = days; }
+                showToast('برنامه ویرایش شد');
+            } else {
+                state.programs.unshift({ id: uid('prog'), name, notes, days, exercises: [] });
+                showToast('برنامه جدید ساخته شد');
+            }
+            saveState();
+            closeModal('program-modal');
+            renderProgramsView();
+        }
+
+        function duplicateProgram(id) {
+            const src = state.programs.find(p => p.id === id);
+            if (!src) return;
+            const copy = JSON.parse(JSON.stringify(src));
+            copy.id = uid('prog');
+            copy.name = `${src.name} (کپی)`;
+            copy.exercises = (copy.exercises || []).map(ex => ({ ...ex, id: uid('ex') }));
+            state.programs.unshift(copy);
+            saveState();
+            renderProgramsView();
+            showToast('برنامه کپی شد');
+        }
+
+        function deleteProgram(id) {
+            askConfirm('حذف برنامه؟', 'این برنامه و حرکات آن حذف می‌شوند (قابل بازگردانی تا چند ثانیه).', () => {
+                armUndo('برنامه حذف شد');
+                state.programs = state.programs.filter(p => p.id !== id);
+                if (state.activeSession && state.activeSession.programId === id) state.activeSession = null;
+                saveState();
+                renderProgramsView();
+            });
+        }
+
+        function openProgramDetail(id) {
+            detailProgramId = id;
+            renderProgramDetail();
+            openModal('program-detail-modal');
+        }
+
+        function renderProgramDetail() {
+            const prog = state.programs.find(p => p.id === detailProgramId);
+            if (!prog) return;
+            document.getElementById('detail-prog-name').textContent = prog.name;
+            document.getElementById('detail-prog-notes').textContent = prog.notes || `${toFa((prog.exercises || []).length)} حرکت`;
+            const list = document.getElementById('detail-exercises-list');
+            const exs = prog.exercises || [];
+            if (exs.length === 0) {
+                list.innerHTML = `<div class="rounded-2xl bg-obsidian-bg border border-dashed border-obsidian-border p-6 text-center text-xs text-gray-400">هنوز حرکتی به این برنامه اضافه نشده است.</div>`;
+                return;
+            }
+            list.innerHTML = exs.map((ex, idx) => {
+                const st = SET_TYPES[ex.setType || 'working'] || SET_TYPES.working;
+                return `
+                    <div class="rounded-2xl bg-obsidian-bg border border-obsidian-border p-3 flex items-center justify-between gap-2">
+                        <div class="min-w-0">
+                            <p class="text-xs font-extrabold text-white truncate">${toFa(idx + 1)}. ${escapeHtml(ex.name)}</p>
+                            <p class="text-[10px] text-gray-400 mt-0.5">${toFa(ex.sets)} ست × ${escapeHtml(ex.reps)} تکرار • ${toFa(ex.weight || 0)} kg ${ex.equipment ? `• ${escapeHtml(ex.equipment)}` : ''} ${ex.rpe ? `• ${escapeHtml(ex.rpe)}` : ''}</p>
+                        </div>
+                        <div class="flex items-center gap-1 shrink-0">
+                            <span class="text-[9px] px-1.5 py-0.5 rounded border ${st.cls}">${st.label}</span>
+                            <button onclick="moveExercise('${ex.id}', -1)" class="px-1.5 py-1 rounded bg-obsidian-elevated text-[10px] text-gray-300">↑</button>
+                            <button onclick="moveExercise('${ex.id}', 1)" class="px-1.5 py-1 rounded bg-obsidian-elevated text-[10px] text-gray-300">↓</button>
+                            <button onclick="openExerciseModal('${ex.id}')" class="px-1.5 py-1 rounded bg-obsidian-elevated text-[10px] text-neon">✎</button>
+                            <button onclick="deleteExercise('${ex.id}')" class="px-1.5 py-1 rounded bg-obsidian-elevated text-[10px] text-red-400">✕</button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function setEquipChip(val) { document.getElementById('ex-equip').value = val; }
+
+        function openExerciseModal(editExId = null) {
+            const prog = state.programs.find(p => p.id === detailProgramId);
+            if (!prog) return;
+            const ex = editExId ? (prog.exercises || []).find(e => e.id === editExId) : null;
+            document.getElementById('exercise-modal-title').textContent = ex ? 'ویرایش حرکت' : 'افزودن حرکت جدید';
+            document.getElementById('ex-edit-id').value = ex ? ex.id : '';
+            document.getElementById('ex-name').value = ex ? ex.name : '';
+            document.getElementById('ex-equip').value = ex ? (ex.equipment || '') : '';
+            document.getElementById('ex-sets').value = ex ? ex.sets : 3;
+            document.getElementById('ex-reps').value = ex ? ex.reps : '12';
+            document.getElementById('ex-weight').value = ex ? (ex.weight || 0) : 0;
+            document.getElementById('ex-set-type').value = ex ? (ex.setType || 'working') : 'working';
+            document.getElementById('ex-rpe').value = ex ? (ex.rpe || '') : '';
+            openModal('exercise-modal');
+        }
+
+        function saveExercise() {
+            const prog = state.programs.find(p => p.id === detailProgramId);
+            if (!prog) return;
+            const name = document.getElementById('ex-name').value.trim();
+            if (!name) { showToast('نام حرکت را وارد کنید'); return; }
+            const payload = {
+                name,
+                equipment: document.getElementById('ex-equip').value.trim(),
+                sets: Math.max(1, parseInt(document.getElementById('ex-sets').value) || 3),
+                reps: document.getElementById('ex-reps').value.trim() || '12',
+                weight: Math.max(0, parseFloat(document.getElementById('ex-weight').value) || 0),
+                setType: document.getElementById('ex-set-type').value || 'working',
+                rpe: document.getElementById('ex-rpe').value.trim(),
+            };
+            const editId = document.getElementById('ex-edit-id').value;
+            if (!Array.isArray(prog.exercises)) prog.exercises = [];
+            if (editId) {
+                const idx = prog.exercises.findIndex(e => e.id === editId);
+                if (idx !== -1) prog.exercises[idx] = { ...prog.exercises[idx], ...payload };
+                showToast('حرکت ویرایش شد');
+            } else {
+                prog.exercises.push({ id: uid('ex'), ...payload });
+                showToast('حرکت اضافه شد');
+            }
+            saveState();
+            closeModal('exercise-modal');
+            renderProgramDetail();
+            renderProgramsView();
+        }
+
+        function moveExercise(exId, delta) {
+            const prog = state.programs.find(p => p.id === detailProgramId);
+            if (!prog || !Array.isArray(prog.exercises)) return;
+            const i = prog.exercises.findIndex(e => e.id === exId);
+            const j = i + delta;
+            if (i < 0 || j < 0 || j >= prog.exercises.length) return;
+            [prog.exercises[i], prog.exercises[j]] = [prog.exercises[j], prog.exercises[i]];
+            saveState();
+            renderProgramDetail();
+        }
+
+        function deleteExercise(exId) {
+            const prog = state.programs.find(p => p.id === detailProgramId);
+            if (!prog) return;
+            armUndo('حرکت حذف شد');
+            prog.exercises = (prog.exercises || []).filter(e => e.id !== exId);
+            saveState();
+            renderProgramDetail();
+            renderProgramsView();
+        }
+
+        function startWorkoutFromDetail() {
+            const id = detailProgramId;
+            closeModal('program-detail-modal');
+            if (id) startWorkout(id);
+        }
+
+        // ============================================================
+        // TAB 2: ACTIVE WORKOUT SESSION & STOPWATCH
+        // ============================================================
+        let sessionStopwatchInterval = null;
+
+        function getPreviousHint(exName) {
+            for (const h of state.history) {
+                const found = (h.exercises || []).find(e => e.name === exName);
+                if (found && found.bestWeight > 0) return `${toFa(found.bestWeight)}kg × ${toFa(found.bestReps || '')}`;
+            }
+            return null;
+        }
+
+        function startWorkout(programId) {
+            const prog = state.programs.find(p => p.id === programId);
+            if (!prog) return;
+            state.activeSession = {
+                programId: prog.id,
+                programName: prog.name,
+                startedAt: Date.now(),
+                exercises: (prog.exercises || []).map(ex => ({
+                    exerciseId: ex.id,
+                    name: ex.name,
+                    equipment: ex.equipment || '',
+                    rpe: ex.rpe || '',
+                    sets: Array.from({ length: ex.sets || 3 }, () => ({
+                        weight: ex.weight || 0,
+                        reps: parseInt(ex.reps) || 12,
+                        type: ex.setType || 'working',
+                        done: false,
+                    })),
+                })),
+            };
+            saveState();
+            switchTab('workout');
+            showToast(`تمرین «${prog.name}» شروع شد`);
+        }
+
+        function startSessionStopwatch() {
+            if (sessionStopwatchInterval) clearInterval(sessionStopwatchInterval);
+            sessionStopwatchInterval = setInterval(() => {
+                const el = document.getElementById('session-stopwatch');
+                if (!el || !state.activeSession) return;
+                const sec = Math.max(0, Math.floor((Date.now() - state.activeSession.startedAt) / 1000));
+                const m = Math.floor(sec / 60), s = sec % 60;
+                el.textContent = toFa(`${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`);
+            }, 1000);
+        }
+
+        function renderWorkoutView() {
+            const container = document.getElementById('workout-container');
+            if (!state.activeSession) {
+                const progOptions = state.programs.map(p => `<option value="${p.id}">${escapeHtml(p.name)}</option>`).join('');
+                container.innerHTML = `
+                    <div class="rounded-3xl bg-obsidian-card border border-obsidian-border p-7 text-center space-y-4">
+                        <h2 class="text-base font-extrabold text-white">جلسه تمرینی فعال نیست</h2>
+                        <p class="text-xs text-gray-400">یکی از برنامه‌های شخصی خود را انتخاب کنید تا تمرین با کرنومتر و تایمر استراحت شروع شود.</p>
+                        ${state.programs.length > 0 ? `
+                            <select id="workout-prog-select" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-bg border border-obsidian-border text-sm text-white focus:border-neon focus:outline-none">${progOptions}</select>
+                            <button onclick="startWorkout(document.getElementById('workout-prog-select').value)" class="w-full py-3 rounded-2xl bg-neon text-obsidian-bg font-extrabold text-sm shadow-neon-sm active:scale-95">شروع جلسه تمرینی</button>
+                        ` : `
+                            <button onclick="switchTab('programs'); openProgramModal();" class="px-5 py-2.5 rounded-xl bg-neon text-obsidian-bg text-xs font-extrabold">+ ساخت برنامه جدید</button>
+                        `}
+                    </div>
+                `;
+                return;
+            }
+
+            startSessionStopwatch();
+            const s = state.activeSession;
+            let totalSets = 0, doneSets = 0, volume = 0;
+            s.exercises.forEach(ex => ex.sets.forEach(st => {
+                totalSets++;
+                if (st.done) { doneSets++; volume += (parseFloat(st.weight) || 0) * (parseInt(st.reps) || 0); }
+            }));
+            const pct = totalSets > 0 ? Math.round((doneSets / totalSets) * 100) : 0;
+            const elapsedSec = Math.max(0, Math.floor((Date.now() - s.startedAt) / 1000));
+            const elapsedStr = toFa(`${String(Math.floor(elapsedSec/60)).padStart(2,'0')}:${String(elapsedSec%60).padStart(2,'0')}`);
+
+            container.innerHTML = `
+                <div class="rounded-2xl bg-obsidian-card border border-neon/35 p-4 space-y-3 shadow-neon-sm">
+                    <div class="flex items-center justify-between gap-2">
+                        <div>
+                            <h2 class="text-sm font-extrabold text-white">${escapeHtml(s.programName)}</h2>
+                            <p class="text-[10px] text-gray-400">حجم انجام‌شده: <span class="text-neon font-bold">${toFa(Math.round(volume))} kg</span> • ${toFa(doneSets)}/${toFa(totalSets)} ست</p>
+                        </div>
+                        <div class="text-left">
+                            <span id="session-stopwatch" class="text-lg font-black text-neon tabular-nums">${elapsedStr}</span>
+                            <p class="text-[9px] text-gray-400">زمان جلسه</p>
+                        </div>
+                    </div>
+                    <div class="w-full h-2 bg-obsidian-bg rounded-full overflow-hidden"><div class="h-full bg-neon progress-glow rounded-full" style="width:${pct}%"></div></div>
+                    <div class="grid grid-cols-2 gap-2">
+                        <button onclick="cancelActiveSession()" class="py-2 rounded-xl bg-obsidian-elevated border border-obsidian-border text-xs font-bold text-gray-300">لغو جلسه</button>
+                        <button onclick="finishWorkoutSession()" class="py-2 rounded-xl bg-neon text-obsidian-bg text-xs font-extrabold shadow-neon-sm active:scale-95">پایان و ذخیره تمرین</button>
+                    </div>
+                </div>
+
+                ${s.exercises.map((ex, ei) => {
+                    const prevHint = getPreviousHint(ex.name);
+                    return `
+                        <div class="rounded-2xl bg-obsidian-card border border-obsidian-border p-3.5 space-y-2.5">
+                            <div class="flex items-center justify-between gap-2">
+                                <div>
+                                    <h3 class="text-xs font-extrabold text-white">${toFa(ei + 1)}. ${escapeHtml(ex.name)}</h3>
+                                    <p class="text-[10px] text-gray-400">${ex.equipment ? escapeHtml(ex.equipment) : ''} ${ex.rpe ? `• ${escapeHtml(ex.rpe)}` : ''} ${prevHint ? `• آخرین رکورد: <span class="text-neon">${prevHint}</span>` : ''}</p>
+                                </div>
+                                <button onclick="addSessionSet(${ei})" class="text-[10px] px-2 py-1 rounded-lg bg-obsidian-elevated border border-neon/35 text-neon font-bold">+ ست</button>
+                            </div>
+                            <div class="space-y-1.5">
+                                ${ex.sets.map((st, si) => {
+                                    const meta = SET_TYPES[st.type] || SET_TYPES.working;
+                                    return `
+                                        <div class="grid grid-cols-12 gap-1.5 items-center text-xs">
+                                            <button onclick="cycleSetType(${ei},${si})" class="col-span-3 py-1.5 rounded-lg border text-[10px] font-bold ${meta.cls}">${toFa(si+1)}•${meta.label}</button>
+                                            <input type="number" step="0.5" value="${st.weight}" onchange="updateSetVal(${ei},${si},'weight',this.value)" class="col-span-3 py-1.5 px-1.5 rounded-lg bg-obsidian-bg border border-obsidian-border text-center text-white tabular-nums focus:border-neon focus:outline-none" placeholder="kg">
+                                            <input type="number" value="${st.reps}" onchange="updateSetVal(${ei},${si},'reps',this.value)" class="col-span-3 py-1.5 px-1.5 rounded-lg bg-obsidian-bg border border-obsidian-border text-center text-white tabular-nums focus:border-neon focus:outline-none" placeholder="تکرار">
+                                            <button onclick="toggleSetDone(${ei},${si})" class="col-span-3 py-1.5 rounded-lg border border-obsidian-border font-extrabold set-check ${st.done ? 'done' : 'bg-obsidian-elevated text-gray-400'}">${st.done ? '✓' : 'تیک'}</button>
+                                        </div>
+                                    `;
+                                }).join('')}
+                            </div>
+                        </div>
+                    `;
+                }).join('')}
+            `;
+        }
+
+        function addSessionSet(ei) {
+            const ex = state.activeSession.exercises[ei];
+            const last = ex.sets[ex.sets.length - 1] || { weight: 0, reps: 12, type: 'working' };
+            ex.sets.push({ weight: last.weight, reps: last.reps, type: last.type, done: false });
+            saveState(); renderWorkoutView();
+        }
+        function cycleSetType(ei, si) {
+            const st = state.activeSession.exercises[ei].sets[si];
+            const idx = SET_TYPE_ORDER.indexOf(st.type || 'working');
+            st.type = SET_TYPE_ORDER[(idx + 1) % SET_TYPE_ORDER.length];
+            saveState(); renderWorkoutView();
+        }
+        function updateSetVal(ei, si, field, val) {
+            const st = state.activeSession.exercises[ei].sets[si];
+            st[field] = field === 'weight' ? Math.max(0, parseFloat(val) || 0) : Math.max(0, parseInt(val) || 0);
+            saveState();
+        }
+        function toggleSetDone(ei, si) {
+            const st = state.activeSession.exercises[ei].sets[si];
+            st.done = !st.done;
+            saveState();
+            renderWorkoutView();
+            if (st.done && state.autoRest) {
+                setTimerPreset(state.restSeconds || 60, `استراحت بین ست (${toFa(state.restSeconds || 60)}s)`);
+                startTimer();
+                openTimerModal();
+            }
+        }
+        function cancelActiveSession() {
+            askConfirm('لغو جلسه تمرینی؟', 'ست‌های تیک‌خورده این جلسه ذخیره نمی‌شوند.', () => {
+                state.activeSession = null;
+                saveState();
+                renderWorkoutView();
+            });
+        }
+
+        function finishWorkoutSession() {
+            const s = state.activeSession;
+            if (!s) return;
+            const durationMin = Math.max(1, Math.round((Date.now() - s.startedAt) / 60000));
+            let totalVolume = 0, completedSets = 0;
+            const newPRs = [];
+            const exSummaries = s.exercises.map(ex => {
+                let bestWeight = 0, bestReps = 0;
+                ex.sets.forEach(st => {
+                    if (!st.done) return;
+                    completedSets++;
+                    const w = parseFloat(st.weight) || 0;
+                    const r = parseInt(st.reps) || 0;
+                    totalVolume += w * r;
+                    if (w > bestWeight) { bestWeight = w; bestReps = r; }
+                });
+                if (bestWeight > 0) {
+                    const existing = state.prs.find(p => p.name.toLowerCase() === ex.name.toLowerCase());
+                    if (!existing || bestWeight > existing.weight) {
+                        if (existing) { existing.weight = bestWeight; existing.reps = bestReps; existing.date = getPersianDate(); }
+                        else { state.prs.unshift({ id: uid('pr'), name: ex.name, weight: bestWeight, reps: bestReps, date: getPersianDate() }); }
+                        newPRs.push(`${ex.name}: ${bestWeight}kg`);
+                    }
+                }
+                return { name: ex.name, bestWeight, bestReps };
+            });
+
+            const record = { id: uid('hist'), programName: s.programName, date: getPersianDate(), ts: Date.now(), durationMin, totalVolume: Math.round(totalVolume), completedSets, exercises: exSummaries };
+            state.history.unshift(record);
+            state.activeSession = null;
+            saveState();
+
+            document.getElementById('summary-title').textContent = s.programName;
+            document.getElementById('summary-stats').innerHTML = `
+                <div class="rounded-xl bg-obsidian-bg p-2.5 border border-obsidian-border"><p class="text-[10px] text-gray-400">مدت</p><p class="text-sm font-black text-white">${toFa(durationMin)}m</p></div>
+                <div class="rounded-xl bg-obsidian-bg p-2.5 border border-obsidian-border"><p class="text-[10px] text-gray-400">حجم کل</p><p class="text-sm font-black text-neon">${toFa(record.totalVolume)}kg</p></div>
+                <div class="rounded-xl bg-obsidian-bg p-2.5 border border-obsidian-border"><p class="text-[10px] text-gray-400">ست‌ها</p><p class="text-sm font-black text-white">${toFa(completedSets)}</p></div>
+            `;
+            document.getElementById('summary-exercises').innerHTML = newPRs.length
+                ? newPRs.map(n => `<div class="rounded-xl bg-neon/10 border border-neon/35 px-3 py-2 text-xs font-bold text-neon">🏆 رکورد جدید: ${escapeHtml(n)}</div>`).join('')
+                : `<div class="rounded-xl bg-obsidian-bg px-3 py-2 text-xs text-gray-400 text-center">تمرین با موفقیت در تاریخچه ثبت شد.</div>`;
+            openModal('summary-modal');
+            renderWorkoutView();
+        }
+
+        // ============================================================
+        // TAB 3: NUTRITION TRACKER & SMART PARSER
+        // ============================================================
+        const FOOD_DB = [
+            { name: 'سینه مرغ', keys: ['سینه مرغ','مرغ پخته','مرغ کبابی','مرغ'], cal: 165, pro: 31, carb: 0, fat: 3.6, unitG: 150 },
+            { name: 'ران مرغ', keys: ['ران مرغ'], cal: 209, pro: 26, carb: 0, fat: 11, unitG: 120 },
+            { name: 'گوشت چرخ‌کرده', keys: ['گوشت چرخ کرده','چرخ کرده','گوشت چرخ‌کرده'], cal: 250, pro: 26, carb: 0, fat: 15, unitG: 100 },
+            { name: 'استیک گوشت', keys: ['استیک','راسته','فیله گوساله','گوشت قرمز'], cal: 210, pro: 28, carb: 0, fat: 10, unitG: 180 },
+            { name: 'ماهی سالمون', keys: ['سالمون','ماهی سالمون'], cal: 208, pro: 20, carb: 0, fat: 13, unitG: 150 },
+            { name: 'ماهی قزل‌آلا', keys: ['قزل آلا','قزل‌آلا','ماهی قزل'], cal: 148, pro: 21, carb: 0, fat: 6.6, unitG: 150 },
+            { name: 'تن ماهی', keys: ['تن ماهی','کنسرو تن','ماهی تن'], cal: 132, pro: 28, carb: 0, fat: 1.5, unitG: 120 },
+            { name: 'تخم‌مرغ', keys: ['تخم مرغ','تخم‌مرغ','تخم مرغ آبپز'], cal: 155, pro: 13, carb: 1.1, fat: 11, unitG: 50 },
+            { name: 'سفیده تخم‌مرغ', keys: ['سفیده تخم مرغ','سفیده'], cal: 52, pro: 11, carb: 0.7, fat: 0.2, unitG: 33 },
+            { name: 'برنج پخته', keys: ['برنج','کته','پلو','برنج سفید'], cal: 130, pro: 2.7, carb: 28, fat: 0.3, unitG: 150 },
+            { name: 'برنج قهوه‌ای', keys: ['برنج قهوه ای','برنج قهوه‌ای'], cal: 112, pro: 2.6, carb: 23, fat: 0.9, unitG: 150 },
+            { name: 'ماکارونی پخته', keys: ['ماکارونی','پاستا'], cal: 131, pro: 5, carb: 25, fat: 1.1, unitG: 150 },
+            { name: 'جو دوسر', keys: ['جو دوسر','اوتمیل','جو'], cal: 389, pro: 16.9, carb: 66, fat: 6.9, unitG: 40 },
+            { name: 'نان سنگک', keys: ['سنگک','نان سنگک'], cal: 250, pro: 8.5, carb: 50, fat: 1.5, unitG: 30 },
+            { name: 'نان بربری', keys: ['بربری','نان بربری'], cal: 265, pro: 8, carb: 53, fat: 1.5, unitG: 30 },
+            { name: 'نان تست', keys: ['تست','نان تست'], cal: 265, pro: 9, carb: 49, fat: 3.2, unitG: 28 },
+            { name: 'سیب‌زمینی', keys: ['سیب زمینی','سیب‌زمینی','سیب زمینی آبپز'], cal: 87, pro: 1.9, carb: 20, fat: 0.1, unitG: 150 },
+            { name: 'سیب‌زمینی شیرین', keys: ['سیب زمینی شیرین','سیب‌زمینی شیرین'], cal: 86, pro: 1.6, carb: 20, fat: 0.1, unitG: 150 },
+            { name: 'شیر کم‌چرب', keys: ['شیر','شیر کم چرب','شیر کم‌چرب'], cal: 42, pro: 3.4, carb: 5, fat: 1, unitG: 240 },
+            { name: 'ماست یونانی', keys: ['ماست یونانی','یونانی'], cal: 73, pro: 10, carb: 3.6, fat: 2, unitG: 150 },
+            { name: 'ماست معمولی', keys: ['ماست','ماست کم چرب'], cal: 61, pro: 3.5, carb: 4.7, fat: 3.3, unitG: 150 },
+            { name: 'پنیر سفید', keys: ['پنیر','پنیر سفید','پنیر فتا'], cal: 264, pro: 14, carb: 4, fat: 21, unitG: 30 },
+            { name: 'پنیر کاتیج', keys: ['کاتیج','پنیر کاتیج'], cal: 98, pro: 11, carb: 3.4, fat: 4.3, unitG: 100 },
+            { name: 'پروتئین وی', keys: ['وی','پروتئین وی','اسکوپ وی'], cal: 400, pro: 80, carb: 8, fat: 5, unitG: 30 },
+            { name: 'کازئین', keys: ['کازئین','پروتئین کازئین'], cal: 370, pro: 78, carb: 6, fat: 2, unitG: 30 },
+            { name: 'موز', keys: ['موز'], cal: 89, pro: 1.1, carb: 23, fat: 0.3, unitG: 118 },
+            { name: 'سیب', keys: ['سیب'], cal: 52, pro: 0.3, carb: 14, fat: 0.2, unitG: 150 },
+            { name: 'خرما', keys: ['خرما'], cal: 277, pro: 1.8, carb: 75, fat: 0.2, unitG: 24 },
+            { name: 'توت‌فرنگی', keys: ['توت فرنگی','توت‌فرنگی'], cal: 32, pro: 0.7, carb: 7.7, fat: 0.3, unitG: 100 },
+            { name: 'پرتقال', keys: ['پرتقال'], cal: 47, pro: 0.9, carb: 12, fat: 0.1, unitG: 130 },
+            { name: 'هندوانه', keys: ['هندوانه'], cal: 30, pro: 0.6, carb: 7.6, fat: 0.2, unitG: 150 },
+            { name: 'بادام', keys: ['بادام'], cal: 579, pro: 21, carb: 22, fat: 50, unitG: 28 },
+            { name: 'گردو', keys: ['گردو'], cal: 654, pro: 15, carb: 14, fat: 65, unitG: 28 },
+            { name: 'بادام‌زمینی', keys: ['بادام زمینی','بادام‌زمینی'], cal: 567, pro: 26, carb: 16, fat: 49, unitG: 28 },
+            { name: 'کره بادام‌زمینی', keys: ['کره بادام زمینی','کره بادام‌زمینی'], cal: 588, pro: 25, carb: 20, fat: 50, unitG: 16 },
+            { name: 'پسته', keys: ['پسته'], cal: 560, pro: 20, carb: 28, fat: 45, unitG: 28 },
+            { name: 'روغن زیتون', keys: ['روغن زیتون','زیتون'], cal: 884, pro: 0, carb: 0, fat: 100, unitG: 14 },
+            { name: 'آووکادو', keys: ['آووکادو','اوکادو'], cal: 160, pro: 2, carb: 9, fat: 15, unitG: 100 },
+            { name: 'عدس پخته', keys: ['عدس','عدسی'], cal: 116, pro: 9, carb: 20, fat: 0.4, unitG: 150 },
+            { name: 'لوبیا پخته', keys: ['لوبیا','خوراک لوبیا'], cal: 127, pro: 8.7, carb: 22.8, fat: 0.5, unitG: 150 },
+            { name: 'نخود پخته', keys: ['نخود'], cal: 164, pro: 8.9, carb: 27, fat: 2.6, unitG: 150 },
+            { name: 'کلم بروکلی', keys: ['بروکلی','کلم بروکلی'], cal: 34, pro: 2.8, carb: 7, fat: 0.4, unitG: 100 },
+            { name: 'خیار', keys: ['خیار'], cal: 15, pro: 0.7, carb: 3.6, fat: 0.1, unitG: 100 },
+            { name: 'گوجه‌فرنگی', keys: ['گوجه','گوجه‌فرنگی','گوجه فرنگی'], cal: 18, pro: 0.9, carb: 3.9, fat: 0.2, unitG: 100 },
+            { name: 'کاهو', keys: ['کاهو','سالاد'], cal: 15, pro: 1.4, carb: 2.9, fat: 0.2, unitG: 80 },
+            { name: 'اسفناج', keys: ['اسفناج'], cal: 23, pro: 2.9, carb: 3.6, fat: 0.4, unitG: 100 },
+            { name: 'هویج', keys: ['هویج'], cal: 41, pro: 0.9, carb: 10, fat: 0.2, unitG: 80 },
+            { name: 'قارچ', keys: ['قارچ'], cal: 22, pro: 3.1, carb: 3.3, fat: 0.3, unitG: 100 },
+            { name: 'ذرت', keys: ['ذرت'], cal: 86, pro: 3.2, carb: 19, fat: 1.2, unitG: 100 },
+            { name: 'نخودفرنگی', keys: ['نخود فرنگی','نخودفرنگی'], cal: 81, pro: 5.4, carb: 14, fat: 0.4, unitG: 100 },
+            { name: 'قهوه سیاه', keys: ['قهوه','اسپرسو','امریکانو'], cal: 2, pro: 0.3, carb: 0, fat: 0, unitG: 240 },
+            { name: 'عسل', keys: ['عسل'], cal: 304, pro: 0.3, carb: 82, fat: 0, unitG: 21 },
+            { name: 'کشمش', keys: ['کشمش'], cal: 299, pro: 3.1, carb: 79, fat: 0.5, unitG: 30 },
+            { name: 'شیر کاکائو', keys: ['شیر کاکائو','شیرکاکائو'], cal: 83, pro: 3.2, carb: 12, fat: 2.5, unitG: 240 },
+            { name: 'کباب کوبیده', keys: ['کوبیده','کباب کوبیده'], cal: 260, pro: 19, carb: 2, fat: 20, unitG: 100 },
+            { name: 'جوجه کباب', keys: ['جوجه','جوجه کباب'], cal: 175, pro: 29, carb: 1, fat: 5.5, unitG: 180 },
+            { name: 'املت', keys: ['املت'], cal: 154, pro: 11, carb: 4, fat: 10, unitG: 150 },
+            { name: 'سویا پخته', keys: ['سویا'], cal: 173, pro: 16.6, carb: 9.9, fat: 9, unitG: 100 },
+            { name: 'توفو', keys: ['توفو'], cal: 76, pro: 8, carb: 1.9, fat: 4.8, unitG: 100 },
+            { name: 'تخم چیا', keys: ['چیا','دانه چیا','تخم چیا'], cal: 486, pro: 17, carb: 42, fat: 31, unitG: 15 },
+            { name: 'تخم شربتی', keys: ['تخم شربتی'], cal: 440, pro: 15, carb: 45, fat: 22, unitG: 15 },
+        ];
+
+        let currentNutDate = new Date().toISOString().slice(0, 10);
+        let activeMealType = 'breakfast';
+        const MEAL_LABELS = { breakfast: 'صبحانه', lunch: 'ناهار', dinner: 'شام', snack: 'میان‌وعده' };
+
+        function shiftNutritionDate(delta) {
+            const d = new Date(currentNutDate + 'T12:00:00');
+            d.setDate(d.getDate() + delta);
+            currentNutDate = d.toISOString().slice(0, 10);
+            renderNutritionView();
+        }
+        function setActiveMeal(meal) {
+            activeMealType = meal;
+            ['breakfast','lunch','dinner','snack'].forEach(m => {
+                const btn = document.getElementById(`meal-btn-${m}`);
+                btn.className = m === meal
+                    ? 'py-1.5 rounded-xl text-[11px] font-bold bg-neon/15 text-neon border border-neon/40'
+                    : 'py-1.5 rounded-xl text-[11px] font-bold bg-obsidian-bg text-gray-400 border border-obsidian-border';
+            });
+        }
+        function getAllFoods() { return [...(state.customFoods || []), ...FOOD_DB]; }
+
+        function parseSmartFoodText(raw) {
+            const text = toEnDigits(raw || '').trim();
+            if (!text) return null;
+            const numMatch = text.match(/(\d+(?:\.\d+)?)/);
+            const qty = numMatch ? parseFloat(numMatch[1]) : 1;
+            const isGrams = /گرم|\bg\b|gr/.test(text);
+            const isCup = /لیوان|پیمانه|اسکوپ/.test(text);
+            const isSpoon = /قاشق/.test(text);
+            const isPalm = /کف دست/.test(text);
+
+            let best = null;
+            for (const f of getAllFoods()) {
+                for (const k of (f.keys || [f.name])) {
+                    if (text.includes(k)) { best = f; break; }
+                }
+                if (best) break;
+            }
+            if (!best) return null;
+
+            let grams = best.unitG || 100;
+            let qtyLabel = '';
+            if (isGrams) { grams = qty; qtyLabel = `${toFa(qty)} گرم`; }
+            else if (isSpoon) { grams = qty * 15; qtyLabel = `${toFa(qty)} قاشق`; }
+            else if (isPalm) { grams = qty * 100; qtyLabel = `${toFa(qty)} کف دست`; }
+            else if (isCup) { grams = qty * (best.unitG || 30); qtyLabel = `${toFa(qty)} پیمانه/لیوان`; }
+            else { grams = qty * (best.unitG || 100); qtyLabel = `${toFa(qty)} عدد/واحد`; }
+
+            const factor = best.isPerUnit ? qty : (grams / 100);
+            return {
+                name: best.name, qtyLabel,
+                cal: Math.round(best.cal * factor),
+                pro: Math.round(best.pro * factor * 10) / 10,
+                carb: Math.round(best.carb * factor * 10) / 10,
+                fat: Math.round(best.fat * factor * 10) / 10,
+            };
+        }
+
+        function previewSmartFood() {
+            const box = document.getElementById('smart-food-preview');
+            const parsed = parseSmartFoodText(document.getElementById('smart-food-input').value);
+            if (!parsed) { box.classList.add('hidden'); return; }
+            box.classList.remove('hidden');
+            box.innerHTML = `<span class="text-neon font-bold">${escapeHtml(parsed.name)}</span> (${parsed.qtyLabel}) — <strong class="text-white">${toFa(parsed.cal)} kcal</strong> | پ: ${toFa(parsed.pro)}g • ک: ${toFa(parsed.carb)}g • چ: ${toFa(parsed.fat)}g`;
+        }
+        function quickFillFood(txt) {
+            const input = document.getElementById('smart-food-input');
+            input.value = txt; previewSmartFood(); input.focus();
+        }
+        function logSmartFood() {
+            const input = document.getElementById('smart-food-input');
+            const parsed = parseSmartFoodText(input.value);
+            if (!parsed) { showToast('غذا شناسایی نشد؛ مثلاً: 200 گرم سینه مرغ'); return; }
+            if (!state.nutritionLogs[currentNutDate]) state.nutritionLogs[currentNutDate] = [];
+            state.nutritionLogs[currentNutDate].unshift({ id: uid('food'), meal: activeMealType, ...parsed });
+            saveState(); input.value = '';
+            document.getElementById('smart-food-preview').classList.add('hidden');
+            renderNutritionView(); showToast(`${parsed.name} ثبت شد`);
+        }
+        function deleteFoodLog(id) {
+            armUndo('غذا حذف شد');
+            state.nutritionLogs[currentNutDate] = (state.nutritionLogs[currentNutDate] || []).filter(f => f.id !== id);
+            saveState(); renderNutritionView();
+        }
+        function addWater(ml) {
+            state.waterLogs[currentNutDate] = (state.waterLogs[currentNutDate] || 0) + ml;
+            saveState(); renderNutritionView(); showToast(`+${toFa(ml)} میلی‌لیتر آب ثبت شد`);
+        }
+        function openCustomFoodModal() { openModal('custom-food-modal'); }
+        function saveCustomFood() {
+            const name = document.getElementById('cf-name').value.trim();
+            if (!name) { showToast('نام غذا را وارد کنید'); return; }
+            const cal = parseFloat(document.getElementById('cf-cal').value) || 0;
+            const pro = parseFloat(document.getElementById('cf-pro').value) || 0;
+            const carb = parseFloat(document.getElementById('cf-carb').value) || 0;
+            const fat = parseFloat(document.getElementById('cf-fat').value) || 0;
+            const isPerUnit = document.getElementById('cf-unit').value === 'unit';
+            const unitG = parseFloat(document.getElementById('cf-unit-grams').value) || 100;
+            state.customFoods.unshift({ name, keys: [name], cal, pro, carb, fat, unitG, isPerUnit });
+            saveState(); closeModal('custom-food-modal'); showToast('غذای دلخواه به دیتابیس اضافه شد');
+        }
+
+        function calcBodyTargets() {
+            const p = state.bodyProfile || { age: 25, height: 178, gender: 'male', activity: 1.55, goal: 'maintain' };
+            const latestW = state.measurements.length > 0 ? (state.measurements[0].weight || 75) : 75;
+            const bmr = p.gender === 'male'
+                ? (10 * latestW) + (6.25 * p.height) - (5 * p.age) + 5
+                : (10 * latestW) + (6.25 * p.height) - (5 * p.age) - 161;
+            const tdee = Math.round(bmr * (p.activity || 1.55));
+            const targetCal = Math.max(1200, p.goal === 'cut' ? tdee - 400 : p.goal === 'bulk' ? tdee + 350 : tdee);
+            const proG = Math.round(latestW * 2);
+            const fatG = Math.round((targetCal * 0.25) / 9);
+            const carbG = Math.max(50, Math.round((targetCal - (proG * 4 + fatG * 9)) / 4));
+            const bmi = p.height > 0 ? Math.round((latestW / ((p.height / 100) ** 2)) * 10) / 10 : 0;
+            return { latestW, bmi, bmr: Math.round(bmr), tdee, targetCal, proG, carbG, fatG };
+        }
+
+        function renderNutritionView() {
+            const todayIso = new Date().toISOString().slice(0, 10);
+            document.getElementById('nut-date-label').textContent = currentNutDate === todayIso ? 'امروز' : currentNutDate;
+            document.getElementById('nut-date-sub').textContent = toFa(currentNutDate);
+
+            const logs = state.nutritionLogs[currentNutDate] || [];
+            const totals = logs.reduce((a, f) => ({ cal: a.cal + f.cal, pro: a.pro + f.pro, carb: a.carb + f.carb, fat: a.fat + f.fat }), { cal: 0, pro: 0, carb: 0, fat: 0 });
+            const t = calcBodyTargets();
+            const pct = (v, m) => Math.min(100, m > 0 ? Math.round((v / m) * 100) : 0);
+
+            document.getElementById('nut-summary-card').innerHTML = `
+                <div class="flex items-center justify-between">
+                    <div>
+                        <p class="text-[11px] text-gray-400">کالری مصرفی</p>
+                        <p class="text-2xl font-black text-neon tabular-nums">${toFa(Math.round(totals.cal))} <span class="text-xs text-gray-400 font-semibold">/ ${toFa(t.targetCal)} kcal</span></p>
+                    </div>
+                    <span class="text-xs font-extrabold px-2.5 py-1 rounded-xl bg-neon/15 text-neon border border-neon/30">${toFa(Math.max(0, t.targetCal - Math.round(totals.cal)))} مانده</span>
+                </div>
+                <div class="w-full h-2.5 bg-obsidian-bg rounded-full overflow-hidden"><div class="h-full bg-neon progress-glow rounded-full" style="width:${pct(totals.cal, t.targetCal)}%"></div></div>
+                <div class="grid grid-cols-3 gap-2 pt-1">
+                    ${[
+                        ['پروتئین', totals.pro, t.proG, 'text-neon', 'bg-neon'],
+                        ['کربوهیدرات', totals.carb, t.carbG, 'text-cyan-300', 'bg-cyan-400'],
+                        ['چربی', totals.fat, t.fatG, 'text-amber-300', 'bg-amber-400'],
+                    ].map(([lbl, v, m, tc, bc]) => `
+                        <div class="rounded-xl bg-obsidian-bg p-2 border border-obsidian-border space-y-1">
+                            <p class="text-[10px] text-gray-400">${lbl}</p>
+                            <p class="text-xs font-black ${tc} tabular-nums">${toFa(Math.round(v))}/${toFa(m)}g</p>
+                            <div class="w-full h-1.5 bg-obsidian-elevated rounded-full overflow-hidden"><div class="h-full ${bc} rounded-full" style="width:${pct(v, m)}%"></div></div>
+                        </div>
+                    `).join('')}
+                </div>
+            `;
+
+            const water = state.waterLogs[currentNutDate] || 0;
+            document.getElementById('water-card').innerHTML = `
+                <div class="flex items-center justify-between">
+                    <div>
+                        <p class="text-xs font-extrabold text-white">مصرف آب</p>
+                        <p class="text-[11px] text-cyan-300 font-bold tabular-nums">${toFa(water)} / ۳۰۰۰ ml</p>
+                    </div>
+                    <div class="flex gap-1.5">
+                        <button onclick="addWater(250)" class="px-2.5 py-1.5 rounded-xl bg-cyan-500/15 border border-cyan-500/40 text-cyan-300 text-[11px] font-bold active:scale-95">+۲۵۰</button>
+                        <button onclick="addWater(500)" class="px-2.5 py-1.5 rounded-xl bg-cyan-500/15 border border-cyan-500/40 text-cyan-300 text-[11px] font-bold active:scale-95">+۵۰۰</button>
+                    </div>
+                </div>
+                <div class="w-full h-2 bg-obsidian-bg rounded-full overflow-hidden"><div class="h-full bg-cyan-400 rounded-full" style="width:${pct(water, 3000)}%"></div></div>
+            `;
+
+            const listEl = document.getElementById('meals-list-container');
+            if (logs.length === 0) {
+                listEl.innerHTML = `<div class="rounded-2xl bg-obsidian-card border border-dashed border-obsidian-border p-6 text-center text-xs text-gray-400">هنوز برای این روز غذایی ثبت نشده است.</div>`;
+                return;
+            }
+            listEl.innerHTML = logs.map(f => `
+                <div class="rounded-2xl bg-obsidian-card border border-obsidian-border p-3.5 flex items-center justify-between gap-2">
+                    <div class="min-w-0">
+                        <div class="flex items-center gap-1.5">
+                            <span class="text-[9px] px-1.5 py-0.5 rounded bg-neon/10 text-neon border border-neon/25 font-bold">${MEAL_LABELS[f.meal] || 'غذا'}</span>
+                            <h4 class="text-xs font-extrabold text-white truncate">${escapeHtml(f.name)}</h4>
+                        </div>
+                        <p class="text-[10px] text-gray-400 mt-1">${f.qtyLabel} • پ: ${toFa(f.pro)}g • ک: ${toFa(f.carb)}g • چ: ${toFa(f.fat)}g</p>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <span class="text-xs font-black text-neon tabular-nums">${toFa(f.cal)}</span>
+                        <button onclick="deleteFoodLog('${f.id}')" class="p-1.5 rounded-lg bg-obsidian-elevated text-gray-400 hover:text-red-400 text-xs">✕</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // ============================================================
+        // TAB 4: BODY MEASUREMENTS & STATS
+        // ============================================================
+        const BODY_FIELDS = [
+            ['weight', 'وزن بدن', 'kg'], ['bodyFat', 'درصد چربی', '%'],
+            ['neck', 'دور گردن', 'cm'], ['shoulder', 'دور شانه', 'cm'],
+            ['chest', 'دور سینه', 'cm'], ['hip', 'دور باسن', 'cm'],
+            ['bicepR', 'بازوی راست', 'cm'], ['bicepL', 'بازوی چپ', 'cm'],
+            ['forearmR', 'ساعد راست', 'cm'], ['forearmL', 'ساعد چپ', 'cm'],
+            ['waist', 'دور کمر', 'cm'], ['abdomen', 'دور شکم', 'cm'],
+            ['thighR', 'ران راست', 'cm'], ['thighL', 'ران چپ', 'cm'],
+            ['calfR', 'ساق راست', 'cm'], ['calfL', 'ساق چپ', 'cm'],
+        ];
+
+        function setBodyGoal(goal) { state.bodyProfile.goal = goal; saveState(); renderBodyView(); }
+        function saveBodyProfile() {
+            state.bodyProfile.age = Math.max(12, parseInt(document.getElementById('bp-age').value) || 25);
+            state.bodyProfile.height = Math.max(120, parseFloat(document.getElementById('bp-height').value) || 178);
+            state.bodyProfile.gender = document.getElementById('bp-gender').value || 'male';
+            state.bodyProfile.activity = parseFloat(document.getElementById('bp-activity').value) || 1.55;
+            saveState(); renderBodyView(); showToast('پروفایل بدنی ذخیره شد');
+        }
+        function openBodyMeasureModal() {
+            const latest = state.measurements[0] || {};
+            BODY_FIELDS.forEach(([key]) => {
+                const el = document.getElementById(`bm-${key}`);
+                if (el) el.value = latest[key] || '';
+            });
+            openModal('body-measure-modal');
+        }
+        function saveBodyMeasurement() {
+            const entry = { id: uid('bm'), date: getPersianDate(), ts: Date.now() };
+            BODY_FIELDS.forEach(([key]) => {
+                const val = parseFloat(document.getElementById(`bm-${key}`).value);
+                if (!isNaN(val) && val > 0) entry[key] = val;
+            });
+            if (!entry.weight) { showToast('لطفاً حداقل وزن بدن را وارد کنید'); return; }
+            state.measurements.unshift(entry);
+            saveState(); closeModal('body-measure-modal'); renderBodyView(); showToast('اندازه‌گیری بدن ثبت شد');
+        }
+        function deleteBodyMeasurement(id) {
+            armUndo('اندازه‌گیری حذف شد');
+            state.measurements = state.measurements.filter(m => m.id !== id);
+            saveState(); renderBodyView();
+        }
+        function renderBodyTrendChart() {
+            const metric = document.getElementById('body-chart-metric').value;
+            const box = document.getElementById('body-trend-chart');
+            const ptsData = state.measurements.filter(m => typeof m[metric] === 'number').slice(0, 10).reverse();
+            if (ptsData.length < 2) {
+                box.innerHTML = `<p class="text-[11px] text-gray-400 text-center py-4">حداقل ۲ اندازه‌گیری برای رسم نمودار لازم است.</p>`;
+                return;
+            }
+            const vals = ptsData.map(d => d[metric]);
+            const minV = Math.min(...vals), maxV = Math.max(...vals);
+            const span = Math.max(0.5, maxV - minV);
+            const pts = ptsData.map((d, i) => {
+                const x = 16 + (i / (ptsData.length - 1)) * 288;
+                const y = 76 - ((d[metric] - minV) / span) * 58;
+                return `${x.toFixed(1)},${y.toFixed(1)}`;
+            });
+            box.innerHTML = `
+                <svg viewBox="0 0 320 90" class="w-full h-24 overflow-visible">
+                    <polyline fill="none" stroke="#39FF14" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" points="${pts.join(' ')}" style="filter:drop-shadow(0 0 6px rgba(57,255,20,0.45))"/>
+                    ${pts.map(p => { const [x,y] = p.split(','); return `<circle cx="${x}" cy="${y}" r="3.5" fill="#39FF14"/>`; }).join('')}
+                </svg>
+            `;
+        }
+        function renderBodyView() {
+            const p = state.bodyProfile;
+            document.getElementById('bp-age').value = p.age;
+            document.getElementById('bp-height').value = p.height;
+            document.getElementById('bp-gender').value = p.gender;
+            document.getElementById('bp-activity').value = String(p.activity);
+            ['cut','maintain','bulk'].forEach(g => {
+                document.getElementById(`goal-btn-${g}`).className = p.goal === g
+                    ? 'py-2 rounded-xl text-[11px] font-bold bg-neon/15 text-neon border border-neon/40'
+                    : 'py-2 rounded-xl text-[11px] font-bold bg-obsidian-bg text-gray-400 border border-obsidian-border';
+            });
+            const t = calcBodyTargets();
+            document.getElementById('body-stats-cards').innerHTML = `
+                <div class="rounded-2xl bg-obsidian-card border border-obsidian-border p-3.5 text-center"><p class="text-[10px] text-gray-400">BMI</p><p class="text-xl font-black text-neon tabular-nums">${toFa(t.bmi)}</p></div>
+                <div class="rounded-2xl bg-obsidian-card border border-obsidian-border p-3.5 text-center"><p class="text-[10px] text-gray-400">BMR (سوخت پایه)</p><p class="text-xl font-black text-white tabular-nums">${toFa(t.bmr)}</p></div>
+                <div class="rounded-2xl bg-obsidian-card border border-obsidian-border p-3.5 text-center"><p class="text-[10px] text-gray-400">TDEE (نگهداری)</p><p class="text-xl font-black text-white tabular-nums">${toFa(t.tdee)}</p></div>
+                <div class="rounded-2xl bg-obsidian-card border border-neon/35 p-3.5 text-center"><p class="text-[10px] text-neon">کالری هدف روزانه</p><p class="text-xl font-black text-neon tabular-nums">${toFa(t.targetCal)}</p></div>
+            `;
+            renderBodyTrendChart();
+            const latest = state.measurements[0], prev = state.measurements[1];
+            const latestGrid = document.getElementById('body-latest-grid');
+            if (!latest) {
+                latestGrid.innerHTML = `<p class="text-xs text-gray-400 text-center py-3">هنوز سایزی ثبت نشده است. روی «+ ثبت سایز جدید» بزنید.</p>`;
+            } else {
+                latestGrid.innerHTML = `
+                    <div class="flex items-center justify-between"><h3 class="text-xs font-extrabold text-white">آخرین اندازه‌ها (${latest.date})</h3></div>
+                    <div class="grid grid-cols-2 gap-2">
+                        ${BODY_FIELDS.filter(([k]) => typeof latest[k] === 'number').map(([k, lbl, unit]) => {
+                            let deltaHtml = '';
+                            if (prev && typeof prev[k] === 'number') {
+                                const diff = Math.round((latest[k] - prev[k]) * 10) / 10;
+                                if (diff !== 0) deltaHtml = `<span class="text-[10px] font-bold ${diff > 0 ? 'text-neon' : 'text-rose-400'}">${diff > 0 ? '▲' : '▼'}${toFa(Math.abs(diff))}</span>`;
+                            }
+                            return `<div class="rounded-xl bg-obsidian-bg border border-obsidian-border px-3 py-2 flex items-center justify-between"><span class="text-[11px] text-gray-400">${lbl}</span><span class="text-xs font-black text-white tabular-nums">${toFa(latest[k])} <small class="text-[9px] text-gray-500">${unit}</small> ${deltaHtml}</span></div>`;
+                        }).join('')}
+                    </div>
+                `;
+            }
+            document.getElementById('body-history-list').innerHTML = state.measurements.map(m => `
+                <div class="rounded-2xl bg-obsidian-card border border-obsidian-border p-3 flex items-center justify-between">
+                    <div><p class="text-xs font-bold text-white">${m.date}</p><p class="text-[10px] text-gray-400">وزن: ${toFa(m.weight)} kg ${m.waist ? `• کمر: ${toFa(m.waist)} cm` : ''} ${m.bicepR ? `• بازو: ${toFa(m.bicepR)} cm` : ''}</p></div>
+                    <button onclick="deleteBodyMeasurement('${m.id}')" class="p-1.5 rounded-lg bg-obsidian-elevated text-gray-400 hover:text-red-400 text-xs">✕</button>
+                </div>
+            `).join('');
+        }
+
+        // ============================================================
+        // TAB 5: RECORDS, ANALYTICS & HISTORY
+        // ============================================================
+        function switchRecordsSubTab(sub) {
+            currentRecordsSubTab = sub;
+            document.getElementById('subtab-prs').className = sub === 'prs' ? 'py-2 rounded-xl text-xs font-bold bg-neon/15 text-neon border border-neon/30 transition' : 'py-2 rounded-xl text-xs font-bold text-gray-400 transition';
+            document.getElementById('subtab-history').className = sub === 'history' ? 'py-2 rounded-xl text-xs font-bold bg-neon/15 text-neon border border-neon/30 transition' : 'py-2 rounded-xl text-xs font-bold text-gray-400 transition';
+            document.getElementById('prs-container').classList.toggle('hidden', sub !== 'prs');
+            document.getElementById('history-container').classList.toggle('hidden', sub !== 'history');
+        }
+
+        function renderRecordsView() {
+            const totalVol = state.history.reduce((s, h) => s + (h.totalVolume || 0), 0);
+            const sessionsCount = state.history.length;
+            const top1RM = state.prs.reduce((m, p) => Math.max(m, estimateEpley1RM(p.weight, p.reps)), 0);
+
+            const now = Date.now();
+            const dayBuckets = Array.from({ length: 7 }, (_, i) => {
+                const start = now - (6 - i) * 86400000;
+                const d = new Date(start);
+                const key = `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`;
+                const count = state.history.filter(h => {
+                    const hd = new Date(h.ts || 0);
+                    return `${hd.getFullYear()}-${hd.getMonth()}-${hd.getDate()}` === key;
+                }).length;
+                return { label: WEEK_DAYS[i].short, count };
+            });
+
+            const volSeries = state.history.slice(0, 8).reverse().map(h => h.totalVolume || 0);
+            let svgPoly = '';
+            if (volSeries.length >= 2) {
+                const minV = Math.min(...volSeries), maxV = Math.max(...volSeries);
+                const span = Math.max(1, maxV - minV);
+                const pts = volSeries.map((v, i) => `${(12 + (i / (volSeries.length - 1)) * 296).toFixed(1)},${(74 - ((v - minV) / span) * 56).toFixed(1)}`);
+                svgPoly = `<polyline fill="none" stroke="#39FF14" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${pts.join(' ')}" style="filter:drop-shadow(0 0 6px rgba(57,255,20,0.45))"/>`;
+            }
+
+            document.getElementById('analytics-card').innerHTML = `
+                <div class="grid grid-cols-3 gap-2 text-center">
+                    <div class="rounded-xl bg-obsidian-bg p-2.5 border border-obsidian-border"><p class="text-[10px] text-gray-400">جلسات</p><p class="text-sm font-black text-white tabular-nums">${toFa(sessionsCount)}</p></div>
+                    <div class="rounded-xl bg-obsidian-bg p-2.5 border border-obsidian-border"><p class="text-[10px] text-gray-400">حجم کل</p><p class="text-sm font-black text-neon tabular-nums">${toFa(Math.round(totalVol))}kg</p></div>
+                    <div class="rounded-xl bg-obsidian-bg p-2.5 border border-obsidian-border"><p class="text-[10px] text-gray-400">بیشترین 1RM</p><p class="text-sm font-black text-white tabular-nums">${toFa(top1RM)}kg</p></div>
+                </div>
+                <div class="rounded-xl bg-obsidian-bg p-2.5 border border-obsidian-border/70">
+                    <p class="text-[10px] text-gray-400 mb-1">روند حجم جلسات اخیر</p>
+                    ${svgPoly ? `<svg viewBox="0 0 320 86" class="w-full h-20">${svgPoly}</svg>` : `<p class="text-[11px] text-gray-500 text-center py-4">با ثبت حداقل ۲ جلسه، نمودار روند حجم نمایش داده می‌شود.</p>`}
+                </div>
+                <div class="grid grid-cols-7 gap-1.5 pt-1">
+                    ${dayBuckets.map(b => `<div class="flex flex-col items-center gap-1"><div class="w-full h-7 rounded-lg ${b.count > 0 ? 'bg-neon/25 border border-neon/60 text-neon' : 'bg-obsidian-bg border border-obsidian-border text-gray-600'} flex items-center justify-center text-[10px] font-bold">${b.count > 0 ? '✓' : '·'}</div><span class="text-[10px] text-gray-400">${b.label}</span></div>`).join('')}
+                </div>
+            `;
+
+            const prsEl = document.getElementById('prs-container');
+            if (state.prs.length === 0) {
+                prsEl.innerHTML = `<div class="rounded-2xl bg-obsidian-card border border-dashed border-obsidian-border p-6 text-center text-xs text-gray-400">هنوز رکورد شخصی ثبت نشده است.</div>`;
+            } else {
+                prsEl.innerHTML = state.prs.map(p => {
+                    const est1RM = estimateEpley1RM(p.weight, p.reps);
+                    return `
+                        <div class="rounded-2xl bg-obsidian-card border border-obsidian-border p-3.5 flex items-center justify-between gap-2">
+                            <div>
+                                <h4 class="text-xs font-extrabold text-white">${escapeHtml(p.name)}</h4>
+                                <p class="text-[10px] text-gray-400 mt-0.5">${p.date || ''} • 1RM تخمینی: <span class="text-neon font-bold">${toFa(est1RM)} kg</span></p>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-sm font-black text-neon tabular-nums">${toFa(p.weight)} kg <small class="text-[10px] text-gray-400">×${toFa(p.reps || 1)}</small></span>
+                                <button onclick="deletePR('${p.id}')" class="p-1.5 rounded-lg bg-obsidian-elevated text-gray-400 hover:text-red-400 text-xs">✕</button>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            const histEl = document.getElementById('history-container');
+            if (state.history.length === 0) {
+                histEl.innerHTML = `<div class="rounded-2xl bg-obsidian-card border border-dashed border-obsidian-border p-6 text-center text-xs text-gray-400">هنوز جلسه‌ای ثبت نشده است.</div>`;
+            } else {
+                histEl.innerHTML = state.history.map(h => `
+                    <div class="rounded-2xl bg-obsidian-card border border-obsidian-border p-3.5 flex items-center justify-between gap-2">
+                        <div>
+                            <h4 class="text-xs font-extrabold text-white">${escapeHtml(h.programName)}</h4>
+                            <p class="text-[10px] text-gray-400 mt-0.5">${h.date} • ${toFa(h.durationMin)} دقیقه • ${toFa(h.completedSets)} ست</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs font-black text-neon tabular-nums">${toFa(h.totalVolume)} kg</span>
+                            <button onclick="deleteHistory('${h.id}')" class="p-1.5 rounded-lg bg-obsidian-elevated text-gray-400 hover:text-red-400 text-xs">✕</button>
+                        </div>
+                    </div>
+                `).join('');
+            }
+        }
+
+        function openPRModal() {
+            document.getElementById('pr-name').value = '';
+            document.getElementById('pr-weight').value = '';
+            document.getElementById('pr-reps').value = '1';
+            openModal('pr-modal');
+        }
+        function saveManualPR() {
+            const name = document.getElementById('pr-name').value.trim();
+            const weight = parseFloat(document.getElementById('pr-weight').value);
+            const reps = parseInt(document.getElementById('pr-reps').value) || 1;
+            if (!name || isNaN(weight) || weight <= 0) { showToast('نام حرکت و وزنه معتبر وارد کنید'); return; }
+            state.prs.unshift({ id: uid('pr'), name, weight, reps, date: getPersianDate() });
+            saveState(); closeModal('pr-modal'); renderRecordsView(); showToast('رکورد شخصی ثبت شد');
+        }
+        function deletePR(id) {
+            armUndo('رکورد حذف شد');
+            state.prs = state.prs.filter(p => p.id !== id);
+            saveState(); renderRecordsView();
+        }
+        function deleteHistory(id) {
+            armUndo('جلسه از تاریخچه حذف شد');
+            state.history = state.history.filter(h => h.id !== id);
+            saveState(); renderRecordsView();
+        }
+
+        // ============================================================
+        // PLATE & DUMBBELL CALCULATOR
+        // ============================================================
+        let calcBarWeight = 20;
+        const PLATES = [25, 20, 15, 10, 5, 2.5, 1.25];
+        const DB_PAIRS = [7.5, 12.5, 15, 20];
+
+        function openCalculatorModal() { setCalcMode('barbell'); renderCalculator(); openModal('calc-modal'); }
+        function setCalcMode(mode) {
+            const isBar = mode === 'barbell';
+            document.getElementById('calc-mode-barbell').className = isBar ? 'py-2 rounded-xl text-xs font-bold bg-neon/15 text-neon border border-neon/35' : 'py-2 rounded-xl text-xs font-bold bg-obsidian-bg text-gray-400 border border-obsidian-border';
+            document.getElementById('calc-mode-dumbbell').className = !isBar ? 'py-2 rounded-xl text-xs font-bold bg-neon/15 text-neon border border-neon/35' : 'py-2 rounded-xl text-xs font-bold bg-obsidian-bg text-gray-400 border border-obsidian-border';
+            document.getElementById('calc-barbell-panel').classList.toggle('hidden', !isBar);
+            document.getElementById('calc-dumbbell-panel').classList.toggle('hidden', isBar);
+            if (!isBar) {
+                document.getElementById('calc-db-list').innerHTML = DB_PAIRS.map(w => `
+                    <div class="rounded-xl bg-obsidian-bg border border-obsidian-border p-3 text-center">
+                        <p class="text-xs font-extrabold text-neon">${toFa(w)} kg × ۲</p>
+                        <p class="text-[10px] text-gray-400 mt-0.5">مجموع: ${toFa(w * 2)} kg</p>
+                    </div>
+                `).join('');
+            }
+        }
+        function setBarWeight(kg, btn) {
+            calcBarWeight = kg;
+            document.querySelectorAll('.calc-bar-btn').forEach(b => b.className = 'calc-bar-btn py-2 rounded-xl bg-obsidian-bg text-gray-300 border border-obsidian-border text-xs font-bold');
+            if (btn) btn.className = 'calc-bar-btn py-2 rounded-xl bg-neon/15 text-neon border border-neon/40 text-xs font-bold';
+            renderCalculator();
+        }
+        function renderCalculator() {
+            const target = parseFloat(document.getElementById('calc-target-kg').value) || 0;
+            const res = document.getElementById('calc-plates-result');
+            if (target <= calcBarWeight) {
+                res.innerHTML = `<p class="text-xs text-gray-300 text-center">وزنه هدف کمتر یا مساوی میله (${toFa(calcBarWeight)} kg) است.</p>`;
+                return;
+            }
+            let perSide = (target - calcBarWeight) / 2;
+            const breakdown = [];
+            for (const p of PLATES) {
+                const count = Math.floor(perSide / p + 1e-9);
+                if (count > 0) { breakdown.push(`${toFa(count)}×${toFa(p)}kg`); perSide -= count * p; }
+            }
+            const rem = Math.round(perSide * 100) / 100;
+            res.innerHTML = `
+                <p class="text-xs font-bold text-white">در هر طرف میله:</p>
+                <div class="flex flex-wrap gap-1.5">${breakdown.length ? breakdown.map(b => `<span class="px-2.5 py-1 rounded-lg bg-neon/15 border border-neon/40 text-neon text-xs font-extrabold">${b}</span>`).join('') : `<span class="text-xs text-gray-400">صفحه‌ای لازم نیست</span>`}</div>
+                ${rem > 0 ? `<p class="text-[10px] text-amber-300">اختلاف باقی‌مانده دوطرفه: ${toFa(rem * 2)} kg</p>` : ''}
+            `;
+        }
+
+        // ============================================================
+        // BACKUP, RESTORE & STORAGE SAFETY
+        // ============================================================
+        function openBackupModal() {
+            const bytes = new Blob([localStorage.getItem(STORAGE_KEY) || '']).size;
+            document.getElementById('storage-usage-badge').textContent = `${toFa((bytes / 1024).toFixed(1))} KB`;
+            openModal('backup-modal');
+        }
+        function exportJSONBackup() {
+            const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url; a.download = `neonfit-backup-${Date.now()}.json`; a.click();
+            URL.revokeObjectURL(url); showToast('فایل پشتیبان JSON دانلود شد');
+        }
+        function exportCSVLogs() {
+            const rows = [['تاریخ', 'برنامه', 'مدت (دقیقه)', 'حجم کل (kg)', 'ست‌های انجام‌شده']];
+            state.history.forEach(h => rows.push([h.date, h.programName, h.durationMin, h.totalVolume, h.completedSets]));
+            const csv = '\uFEFF' + rows.map(r => r.map(c => `"${String(c).replace(/"/g, '""')}"`).join(',')).join('\n');
+            const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url; a.download = `neonfit-history-${Date.now()}.csv`; a.click();
+            URL.revokeObjectURL(url); showToast('فایل CSV تاریخچه دانلود شد');
+        }
+        function importJSONBackup(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = () => {
+                try {
+                    const parsed = JSON.parse(reader.result);
+                    if (!parsed || !Array.isArray(parsed.programs)) { showToast('فایل پشتیبان نامعتبر است'); return; }
+                    state = migrateParsed(parsed);
+                    saveState(); closeModal('backup-modal'); renderProgramsView(); showToast('پشتیبان با موفقیت بازیابی شد');
+                } catch (e) { showToast('خطا در خواندن فایل JSON'); }
+            };
+            reader.readAsText(file);
+        }
+        function resetAllData() {
+            askConfirm('پاکسازی کامل؟', 'تمام برنامه‌ها، تغذیه، اندازه‌های بدن و رکوردها حذف می‌شوند.', () => {
+                state = defaultState(); saveState(); closeModal('backup-modal'); renderProgramsView(); showToast('تمام داده‌ها پاک شد');
+            });
+        }
+
+        // ============================================================
+        // TIMER MODAL & AUDIO
+        // ============================================================
+        let timerTotal = state.restSeconds || 60;
+        let timerRemaining = timerTotal;
+        let timerInterval = null;
+        let isTimerRunning = false;
+        const RING_CIRCUMFERENCE = 2 * Math.PI * 88;
+
+        function openTimerModal() { updateTimerUI(); renderToggles(); openModal('timer-modal'); }
+        function formatTime(sec) {
+            const m = Math.floor(sec / 60), s = sec % 60;
+            return toFa(`${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`);
+        }
+        function updateTimerUI() {
+            const f = formatTime(timerRemaining);
+            document.getElementById('timer-display').textContent = f;
+            document.getElementById('header-timer-badge').textContent = f;
+            const ratio = timerTotal > 0 ? timerRemaining / timerTotal : 0;
+            document.getElementById('timer-ring').style.strokeDashoffset = RING_CIRCUMFERENCE * (1 - ratio);
+        }
+        function adjustTimer(delta) {
+            timerRemaining = Math.max(0, timerRemaining + delta);
+            if (timerRemaining > timerTotal) timerTotal = timerRemaining;
+            updateTimerUI();
+        }
+        function setTimerPreset(seconds, label) {
+            stopTimer(); timerTotal = seconds; timerRemaining = seconds;
+            if (seconds <= 180) { state.restSeconds = seconds; saveState(); }
+            document.getElementById('timer-mode-label').textContent = label;
+            document.getElementById('timer-status').textContent = 'آماده شروع';
+            updateTimerUI();
+        }
+        function applyCustomTimer() {
+            const val = parseInt(document.getElementById('custom-timer-seconds').value);
+            if (!val || val < 5) { showToast('حداقل ۵ ثانیه وارد کنید'); return; }
+            setTimerPreset(val, `تایمر دلخواه (${toFa(val)} ثانیه)`);
+        }
+        function startTimer() {
+            if (isTimerRunning) return;
+            if (timerRemaining <= 0) timerRemaining = timerTotal;
+            isTimerRunning = true;
+            document.getElementById('timer-toggle-text').textContent = 'توقف';
+            document.getElementById('timer-play-icon').innerHTML = '<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';
+            document.getElementById('timer-status').textContent = 'در حال شمارش...';
+            timerInterval = setInterval(() => {
+                timerRemaining--; updateTimerUI();
+                if (timerRemaining <= 0) {
+                    stopTimer();
+                    document.getElementById('timer-status').textContent = 'زمان تمام شد!';
+                    playBeep();
+                    if (state.vibration && navigator.vibrate) navigator.vibrate([200, 100, 200]);
+                    showToast('زمان استراحت تمام شد!');
+                }
+            }, 1000);
+        }
+        function stopTimer() {
+            isTimerRunning = false;
+            if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+            document.getElementById('timer-toggle-text').textContent = 'شروع';
+            document.getElementById('timer-play-icon').innerHTML = '<path d="M8 5v14l11-7z"/>';
+        }
+        function toggleTimer() { isTimerRunning ? (stopTimer(), document.getElementById('timer-status').textContent = 'متوقف شد') : startTimer(); }
+        function resetTimer() { stopTimer(); timerRemaining = timerTotal; document.getElementById('timer-status').textContent = 'آماده شروع'; updateTimerUI(); }
+        function toggleAutoRest() { state.autoRest = !state.autoRest; saveState(); renderToggles(); }
+        function toggleVibration() { state.vibration = !state.vibration; saveState(); renderToggles(); }
+        function renderToggles() {
+            document.getElementById('auto-rest-toggle').className = state.autoRest ? 'w-12 h-7 rounded-full bg-neon p-1 transition flex items-center justify-end' : 'w-12 h-7 rounded-full bg-obsidian-elevated border border-obsidian-border p-1 transition flex items-center justify-start';
+            document.getElementById('vibration-toggle').className = state.vibration ? 'w-12 h-7 rounded-full bg-neon p-1 transition flex items-center justify-end' : 'w-12 h-7 rounded-full bg-obsidian-elevated border border-obsidian-border p-1 transition flex items-center justify-start';
+        }
+        function playBeep() {
+            try {
+                const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                if (!AudioCtx) return;
+                const ctx = new AudioCtx();
+                [523.25, 659.25, 783.99].forEach((freq, i) => {
+                    const osc = ctx.createOscillator(), gain = ctx.createGain();
+                    osc.type = 'sine'; osc.frequency.value = freq; gain.gain.value = 0.15;
+                    osc.connect(gain); gain.connect(ctx.destination);
+                    osc.start(ctx.currentTime + i * 0.15); osc.stop(ctx.currentTime + i * 0.15 + 0.13);
+                });
+            } catch (e) {}
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderProgramsView();
+            renderToggles();
+            updateTimerUI();
+        });
+    </script>
+</body>
+</html>
